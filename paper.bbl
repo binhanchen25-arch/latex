@@ -1,0 +1,105 @@
+\begin{thebibliography}{14}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{#1}
+\expandafter\ifx\csname urlstyle\endcsname\relax\else
+  \urlstyle{same}\fi
+\expandafter\ifx\csname href\endcsname\relax
+  \DeclareUrlCommand\doi{\urlstyle{rm}}
+  \def\eprint#1#2{#2}
+\else
+  \def\doi#1{\href{https://doi.org/#1}{\nolinkurl{#1}}}
+  \let\eprint\href
+\fi
+
+\bibitem[Allamanis et~al.(2018)Allamanis, Barr, Devanbu, and
+  Sutton]{allamanis2018survey}
+ALLAMANIS M, BARR E~T, DEVANBU P, et~al.
+\newblock A survey of machine learning for big code and
+  naturalness\allowbreak[J].
+\newblock ACM Computing Surveys, 2018, 51\allowbreak (4): 1-37.
+
+\bibitem[Chen et~al.(2021)Chen, Tworek, Jun, et~al.]{chen2021codex}
+CHEN M, TWOREK J, JUN H, et~al.
+\newblock Evaluating large language models trained on code\allowbreak[A].
+\newblock 2021.
+
+\bibitem[Li et~al.(2022)Li, Choi, Chung, et~al.]{li2022alphacode}
+LI Y, CHOI D, CHUNG J, et~al.
+\newblock Competition-level code generation with alphacode\allowbreak[J].
+\newblock Science, 2022, 378\allowbreak (6624): 1092-1097.
+
+\bibitem[Roziere et~al.(2023)Roziere, Gehring, Gloeckle,
+  et~al.]{roziere2023codellama}
+ROZIERE B, GEHRING J, GLOECKLE F, et~al.
+\newblock Code llama: Open foundation models for code\allowbreak[A].
+\newblock 2023.
+
+\bibitem[Li et~al.(2023)Li, Allal, Zi, et~al.]{li2023starcoder}
+LI R, ALLAL L~B, ZI Y, et~al.
+\newblock Starcoder: may the source be with you!\allowbreak[A].
+\newblock 2023.
+
+\bibitem[Lewis et~al.(2020)Lewis, Perez, Piktus, et~al.]{lewis2020rag}
+LEWIS P, PEREZ E, PIKTUS A, et~al.
+\newblock Retrieval-augmented generation for knowledge-intensive nlp
+  tasks\allowbreak[C]//\allowbreak
+Advances in Neural Information Processing Systems: Vol.~33.
+\newblock 2020: 9459-9474.
+
+\bibitem[Lu et~al.(2022)Lu, Duan, Han, et~al.]{lu2022reacc}
+LU S, DUAN N, HAN H, et~al.
+\newblock Reacc: A retrieval-augmented code completion
+  framework\allowbreak[C]//\allowbreak
+Proceedings of ACL.
+\newblock 2022: 6227-6240.
+
+\bibitem[Zhou et~al.(2023)Zhou, Alon, Xu, et~al.]{zhou2023docprompting}
+ZHOU S, ALON U, XU F~F, et~al.
+\newblock Docprompting: Generating code by retrieving the
+  docs\allowbreak[C]//\allowbreak
+Proceedings of ICLR.
+\newblock 2023.
+
+\bibitem[Di et~al.(2024)Di, Jiang, Wang, et~al.]{di2024codefuse}
+DI P, JIANG J, WANG Y, et~al.
+\newblock Codefuse-13b: A pretrained multi-lingual code large language
+  model\allowbreak[A].
+\newblock 2024.
+
+\bibitem[Ayewah et~al.(2008)Ayewah, Pugh, Morgenthaler,
+  et~al.]{ayewah2008findbugs}
+AYEWAH N, PUGH W, MORGENTHALER J~D, et~al.
+\newblock Using static analysis to find bugs\allowbreak[C]//\allowbreak
+IEEE Software: Vol.~25.
+\newblock 2008: 22-29.
+
+\bibitem[Pradel et~al.(2018)Pradel and Sen]{pradel2018deepbugs}
+PRADEL M, SEN K.
+\newblock Deepbugs: A learning approach to name-based bug
+  detection\allowbreak[C]//\allowbreak
+Proceedings of ACM OOPSLA.
+\newblock 2018: 147:1-147:25.
+
+\bibitem[Fu et~al.(2022)Fu and Tantithamthavorn]{fu2022linevul}
+FU M, TANTITHAMTHAVORN C.
+\newblock Linevul: A transformer-based line-level vulnerability
+  prediction\allowbreak[C]//\allowbreak
+Proceedings of MSR.
+\newblock 2022: 608-620.
+
+\bibitem[Feng et~al.(2020)Feng, Guo, Tang, et~al.]{feng2020codebert}
+FENG Z, GUO D, TANG D, et~al.
+\newblock Codebert: A pre-trained model for programming and natural
+  languages\allowbreak[C]//\allowbreak
+Findings of EMNLP.
+\newblock 2020: 1536-1547.
+
+\bibitem[Sobania et~al.(2023)Sobania, Briesch, Hanna, and
+  Petke]{sobania2023analysis}
+SOBANIA D, BRIESCH M, HANNA C, et~al.
+\newblock An analysis of the automatic bug fixing performance of
+  chatgpt\allowbreak[C]//\allowbreak
+Proceedings of ICSE Workshop on Automated Program Repair.
+\newblock 2023.
+
+\end{thebibliography}

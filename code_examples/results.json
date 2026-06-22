@@ -1,0 +1,150 @@
+{
+  "code_generation": {
+    "n_problems": 15,
+    "GPT4_direct_pass1": 0.0,
+    "GPT4_simple_pass1": 53.3,
+    "codeassist_pass1": 93.3,
+    "records": [
+      {
+        "task_id": "HumanEval/0",
+        "naive": false,
+        "simple_prompt": false,
+        "codeassist": true
+      },
+      {
+        "task_id": "HumanEval/1",
+        "naive": false,
+        "simple_prompt": true,
+        "codeassist": true
+      },
+      {
+        "task_id": "HumanEval/2",
+        "naive": false,
+        "simple_prompt": false,
+        "codeassist": true
+      },
+      {
+        "task_id": "HumanEval/3",
+        "naive": false,
+        "simple_prompt": false,
+        "codeassist": true
+      },
+      {
+        "task_id": "HumanEval/4",
+        "naive": false,
+        "simple_prompt": true,
+        "codeassist": true
+      },
+      {
+        "task_id": "HumanEval/5",
+        "naive": false,
+        "simple_prompt": false,
+        "codeassist": true
+      },
+      {
+        "task_id": "HumanEval/6",
+        "naive": false,
+        "simple_prompt": false,
+        "codeassist": true
+      },
+      {
+        "task_id": "HumanEval/7",
+        "naive": false,
+        "simple_prompt": true,
+        "codeassist": true
+      },
+      {
+        "task_id": "HumanEval/8",
+        "naive": false,
+        "simple_prompt": true,
+        "codeassist": true
+      },
+      {
+        "task_id": "HumanEval/9",
+        "naive": false,
+        "simple_prompt": true,
+        "codeassist": true
+      },
+      {
+        "task_id": "HumanEval/10",
+        "naive": false,
+        "simple_prompt": false,
+        "codeassist": false
+      },
+      {
+        "task_id": "HumanEval/11",
+        "naive": false,
+        "simple_prompt": true,
+        "codeassist": true
+      },
+      {
+        "task_id": "HumanEval/12",
+        "naive": false,
+        "simple_prompt": false,
+        "codeassist": true
+      },
+      {
+        "task_id": "HumanEval/13",
+        "naive": false,
+        "simple_prompt": true,
+        "codeassist": true
+      },
+      {
+        "task_id": "HumanEval/14",
+        "naive": false,
+        "simple_prompt": true,
+        "codeassist": true
+      }
+    ]
+  },
+  "defect_detection": {
+    "n_samples": 40,
+    "pylint": {
+      "TP": 4,
+      "FP": 0,
+      "TN": 20,
+      "FN": 16,
+      "precision": 100.0,
+      "recall": 20.0,
+      "f1": 33.3
+    },
+    "pylint_time_s": 50.778,
+    "ast_only": {
+      "TP": 10,
+      "FP": 5,
+      "TN": 15,
+      "FN": 10,
+      "precision": 66.7,
+      "recall": 50.0,
+      "f1": 57.1
+    },
+    "ast_time_s": 0.00625,
+    "combined": {
+      "TP": 5,
+      "FP": 0,
+      "TN": 20,
+      "FN": 15,
+      "precision": 100.0,
+      "recall": 25.0,
+      "f1": 40.0
+    },
+    "combined_time_s": 50.941
+  },
+  "ablation": {
+    "full_system_f1": 40.0,
+    "no_ast_stage_f1": 33.3,
+    "no_llm_stage_f1": 57.1,
+    "delta_no_ast": 6.7,
+    "delta_no_llm": -17.1
+  },
+  "timing": {
+    "ast": {
+      "mean_ms": 0.3,
+      "p95_ms": 0.7
+    },
+    "pylint": {
+      "mean_ms": 1295.2,
+      "p95_ms": 1397.4
+    }
+  }
+}
