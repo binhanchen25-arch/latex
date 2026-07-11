@@ -1,14 +1,13 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.6.16)  16 JUN 2026 13:49
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.3.1)  12 JUL 2026 07:31
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
 **\PassOptionsToPackage{fontset=fandol}{ctex}\input{paper.tex}
-(paper.tex (CjC.cls
+(./paper.tex (./CjC.cls
 Document Class: CjC 2019/01/01 v0.1 CjC LaTeX Chinese template class
-
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/base\article.cls
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/base/article.cls
 Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/base\size10.clo
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/base/size10.clo
 File: size10.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
 )
 \c@part=\count271
@@ -23,11 +22,11 @@ File: size10.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
 \belowcaptionskip=\skip50
 \bibindent=\dimen148
 )
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/base\ifthen.sty
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/base/ifthen.sty
 Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
 )
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/sttools\flushend
-.sty
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/sttools/flushend.st
+y
 Package: flushend 2025/06/18 v4.3 Balancing columns in twocolumn mode (ST)
 \flushend@@lastskip@a=\skip51
 \flushend@@lastskip@b=\skip52
@@ -49,39 +48,38 @@ Package: flushend 2025/06/18 v4.3 Balancing columns in twocolumn mode (ST)
 \atColsEnd=\toks18
 \oldbreak@skip=\dimen153
 )
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphic
-x.sty
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/graphics/graphicx.s
+ty
 Package: graphicx 2024/12/31 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
 
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.
-sty
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/graphics/keyval.sty
 Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
 \KV@toks@=\toks19
 )
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphic
-s.sty
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/graphics/graphics.s
+ty
 Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
 
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.st
-y
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/graphics/trig.sty
 Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
 )
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\gra
-phics.cfg
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/graphics-cfg/graphi
+cs.cfg
 File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
 )
 Package graphics Info: Driver file: xetex.def on input line 106.
 
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\xet
-ex.def
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/graphics-def/xetex.
+def
 File: xetex.def 2025/11/01 v5.0p Graphics/color driver for xetex
 ))
 \Gin@req@height=\dimen154
 \Gin@req@width=\dimen155
 )
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\times.sty
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/psnfss/times.sty
 Package: times 2020/03/25 PSNFSS-v9.3 (SPQR) 
-) (picins.sty Option `picins' Version 3.0 Sep. 1992, TH Darmstadt/HRZ
+)
+(./picins.sty Option `picins' Version 3.0 Sep. 1992, TH Darmstadt/HRZ
 \@BILD=\box61
 \@TEXT=\box62
 \d@breite=\dimen156
@@ -126,16 +124,15 @@ Package: times 2020/03/25 PSNFSS-v9.3 (SPQR)
 \c@envdp=\count302
 \d@envb=\dimen172
 )
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/ccaption\ccaptio
-n.sty
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/ccaption/ccaption.s
+ty
 Package: ccaption 2011/08/07 v3.2c Extended captioning and new floats
 \@contcwidth=\skip54
 \@contindw=\skip55
 \abovelegendskip=\skip56
 \belowlegendskip=\skip57
 \c@newflo@tctr=\count303
-)
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/tools\calc.sty
+) (/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/tools/calc.sty
 Package: calc 2025/03/01 v4.3b Infix arithmetic (KKT,FJ)
 \calc@Acount=\count304
 \calc@Bcount=\count305
@@ -149,32 +146,40 @@ LaTeX Info: Redefining \addtolength on input line 87.
 \calc@Cskip=\skip60
 )
 \CjC@linespace=\skip61
-) (ctex.sty
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\expl3.s
-ty
-Package: expl3 2025-12-24 L3 programming layer (loader) 
+) (/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/ctex/ctex.sty
 
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3back
-end-xetex.def
+LaTeX Warning: You have requested release `2026/06/01' of LaTeX,
+               but only release `2025-11-01' is available.
+
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/l3kernel/expl3.sty
+Package: expl3 2026-01-19 L3 programming layer (loader) 
+
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/l3backend/l3backend
+-xetex.def
 File: l3backend-xetex.def 2025-10-09 L3 backend support: XeTeX
 \g__graphics_track_int=\count307
 \g__pdfannot_backend_int=\count308
 \g__pdfannot_backend_link_int=\count309
 ))
-Package: ctex 2022/07/14 v2.5.10 Chinese adapter in LaTeX (CTEX)
+Package: ctex 2026/07/01 v2.6.1 Chinese adapter in LaTeX (CTEX)
 
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/ctex\ctexhook.st
-y
-Package: ctexhook 2022/07/14 v2.5.10 Document and package hooks (CTEX)
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/ctex/ctexhook.sty
+
+LaTeX Warning: You have requested release `2026/06/01' of LaTeX,
+               but only release `2025-11-01' is available.
+
+Package: ctexhook 2026/07/01 v2.6.1 Document and package hooks (CTEX)
 )
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/ctex\ctexpatch.s
-ty
-Package: ctexpatch 2022/07/14 v2.5.10 Patching commands (CTEX)
-)
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/base\fix-cm.sty
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/ctex/ctexpatch.sty
+
+LaTeX Warning: You have requested release `2026/06/01' of LaTeX,
+               but only release `2025-11-01' is available.
+
+Package: ctexpatch 2026/07/01 v2.6.1 Patching commands (CTEX)
+) (/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/base/fix-cm.sty
 Package: fix-cm 2020/11/24 v1.1t fixes to LaTeX
 
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/base\ts1enc.def
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/base/ts1enc.def
 File: ts1enc.def 2001/06/05 v3.0e (jk/car/fm) Standard LaTeX file
 LaTeX Font Info:    Redeclaring font encoding TS1 on input line 47.
 LaTeX Encoding Info:    Redeclaring text command \capitalcedilla (encoding TS1)
@@ -438,20 +443,23 @@ t line 194.
 \g__ctex_section_depth_int=\count311
 \g__ctex_font_size_int=\count312
 
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/ctex/config\ctex
-opts.cfg
-File: ctexopts.cfg 2022/07/14 v2.5.10 Option configuration file (CTEX)
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/ctex/config/ctexopt
+s.cfg
+File: ctexopts.cfg 2026/07/01 v2.6.1 Option configuration file (CTEX)
 )
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/ctex/engine\ctex
--engine-xetex.def
-File: ctex-engine-xetex.def 2022/07/14 v2.5.10 XeLaTeX adapter (CTEX)
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/ctex/engine/ctex-en
+gine-xetex.def
+File: ctex-engine-xetex.def 2026/07/01 v2.6.1 XeLaTeX adapter (CTEX)
 
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/xelatex/xecjk\xeCJK.st
-y
-Package: xeCJK 2022/08/05 v3.9.1 Typesetting CJK scripts with XeLaTeX
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/xelatex/xecjk/xeCJK.sty
 
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/xtemp
-late\xtemplate.sty
+LaTeX Warning: You have requested release `2026/06/01' of LaTeX,
+               but only release `2025-11-01' is available.
+
+Package: xeCJK 2026/07/01 v3.10.1 Typesetting CJK scripts with XeLaTeX
+
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/l3packages/xtemplat
+e/xtemplate.sty
 Package: xtemplate 2025-10-09 L3 Experimental prototype document functions
 )
 \l__xeCJK_tmp_int=\count313
@@ -480,51 +488,52 @@ Package: xtemplate 2025-10-09 L3 Experimental prototype document functions
 \c__xeCJK_default-space_node_skip=\skip64
 \l__xeCJK_ccglue_skip=\skip65
 \l__xeCJK_ecglue_skip=\skip66
+\g__xeCJK_par_guard_dim=\dimen182
 \l__xeCJK_punct_kern_skip=\skip67
 \l__xeCJK_indent_box=\box66
 \l__xeCJK_last_penalty_int=\count319
-\l__xeCJK_last_bound_dim=\dimen182
-\l__xeCJK_last_kern_dim=\dimen183
+\l__xeCJK_last_bound_dim=\dimen183
+\l__xeCJK_last_kern_dim=\dimen184
 \l__xeCJK_widow_penalty_int=\count320
 
 LaTeX template Info: Declaring template type 'xeCJK/punctuation' taking 0
-(template)           argument(s) on line 2396.
+(template)           argument(s) on line 2625.
 
-\l__xeCJK_fixed_punct_width_dim=\dimen184
-\l__xeCJK_mixed_punct_width_dim=\dimen185
-\l__xeCJK_middle_punct_width_dim=\dimen186
-\l__xeCJK_fixed_margin_width_dim=\dimen187
-\l__xeCJK_mixed_margin_width_dim=\dimen188
-\l__xeCJK_middle_margin_width_dim=\dimen189
-\l__xeCJK_bound_punct_width_dim=\dimen190
-\l__xeCJK_bound_margin_width_dim=\dimen191
-\l__xeCJK_margin_minimum_dim=\dimen192
-\l__xeCJK_kerning_total_width_dim=\dimen193
-\l__xeCJK_same_align_margin_dim=\dimen194
-\l__xeCJK_different_align_margin_dim=\dimen195
-\l__xeCJK_kerning_margin_width_dim=\dimen196
-\l__xeCJK_kerning_margin_minimum_dim=\dimen197
-\l__xeCJK_bound_dim=\dimen198
-\l__xeCJK_reverse_bound_dim=\dimen199
-\l__xeCJK_margin_dim=\dimen256
-\l__xeCJK_minimum_bound_dim=\dimen257
-\l__xeCJK_kerning_margin_dim=\dimen258
+\l__xeCJK_fixed_punct_width_dim=\dimen185
+\l__xeCJK_mixed_punct_width_dim=\dimen186
+\l__xeCJK_middle_punct_width_dim=\dimen187
+\l__xeCJK_fixed_margin_width_dim=\dimen188
+\l__xeCJK_mixed_margin_width_dim=\dimen189
+\l__xeCJK_middle_margin_width_dim=\dimen190
+\l__xeCJK_bound_punct_width_dim=\dimen191
+\l__xeCJK_bound_margin_width_dim=\dimen192
+\l__xeCJK_margin_minimum_dim=\dimen193
+\l__xeCJK_kerning_total_width_dim=\dimen194
+\l__xeCJK_same_align_margin_dim=\dimen195
+\l__xeCJK_different_align_margin_dim=\dimen196
+\l__xeCJK_kerning_margin_width_dim=\dimen197
+\l__xeCJK_kerning_margin_minimum_dim=\dimen198
+\l__xeCJK_bound_dim=\dimen199
+\l__xeCJK_reverse_bound_dim=\dimen256
+\l__xeCJK_margin_dim=\dimen257
+\l__xeCJK_minimum_bound_dim=\dimen258
+\l__xeCJK_kerning_margin_dim=\dimen259
 \g__xeCJK_family_int=\count321
 \l__xeCJK_fam_int=\count322
 \g__xeCJK_fam_allocation_int=\count323
 \l__xeCJK_verb_case_int=\count324
 \l__xeCJK_verb_exspace_skip=\skip68
 
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/fontspec\fontspe
-c.sty
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/xpars
-e\xparse.sty
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/fontspec/fontspec.s
+ty
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/l3packages/xparse/x
+parse.sty
 Package: xparse 2025-10-09 L3 Experimental document command parser
 )
 Package: fontspec 2025/09/29 v2.9g Font selection for XeLaTeX and LuaLaTeX
 
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/fontspec\fontspe
-c-xetex.sty
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/fontspec/fontspec-x
+etex.sty
 Package: fontspec-xetex 2025/09/29 v2.9g Font selection for XeLaTeX and LuaLaTe
 X
 \l__fontspec_script_int=\count325
@@ -538,55 +547,55 @@ X
 \l__fontspec_emdef_int=\count333
 \l__fontspec_strong_int=\count334
 \l__fontspec_strongdef_int=\count335
-\l__fontspec_tmpa_dim=\dimen259
-\l__fontspec_tmpb_dim=\dimen260
-\l__fontspec_tmpc_dim=\dimen261
+\l__fontspec_tmpa_dim=\dimen260
+\l__fontspec_tmpb_dim=\dimen261
+\l__fontspec_tmpc_dim=\dimen262
 
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/base/fontenc.sty
 Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
 )
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/fontspec\fontspe
-c.cfg)))
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/xelatex/xecjk\xeCJK.cf
-g
-File: xeCJK.cfg 2022/08/05 v3.9.1 Configuration file for xeCJK package
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/fontspec/fontspec.c
+fg)))
+\l__xeCJK_default_char_int=\count336
+
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/xelatex/xecjk/xeCJK.cfg
+File: xeCJK.cfg 2026/07/01 v3.10.1 Configuration file for xeCJK package
 ))
-\ccwd=\dimen262
+\ccwd=\dimen263
 \l__ctex_ccglue_skip=\skip69
 )
-\l__ctex_ziju_dim=\dimen263
+\l__ctex_ziju_dim=\dimen264
 
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/zhnumber\zhnumbe
-r.sty
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/zhnumber/zhnumber.s
+ty
 Package: zhnumber 2022/07/14 v3.0 Typesetting numbers with Chinese glyphs
-\l__zhnum_scale_int=\count336
-\l__zhnum_tmp_int=\count337
+\l__zhnum_scale_int=\count337
+\l__zhnum_tmp_int=\count338
 
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/zhnumber\zhnumbe
-r-utf8.cfg
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/zhnumber/zhnumber-u
+tf8.cfg
 File: zhnumber-utf8.cfg 2022/07/14 v3.0 Chinese numerals with UTF8 encoding
 ))
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/ctex/scheme\ctex
--scheme-chinese.def
-File: ctex-scheme-chinese.def 2022/07/14 v2.5.10 Chinese scheme for generic (CT
-EX)
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/ctex/scheme/ctex-sc
+heme-chinese.def
+File: ctex-scheme-chinese.def 2026/07/01 v2.6.1 Chinese scheme for generic (CTE
+X)
 
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/ctex/config\ctex
--name-utf8.cfg
-File: ctex-name-utf8.cfg 2022/07/14 v2.5.10 Caption with encoding UTF-8 (CTEX)
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/ctex/config/ctex-na
+me-utf8.cfg
+File: ctex-name-utf8.cfg 2026/07/01 v2.6.1 Caption with encoding UTF-8 (CTEX)
 ))
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/tools\indentfirs
-t.sty
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/tools/indentfirst.s
+ty
 Package: indentfirst 2023/07/02 v1.03 Indent first paragraph (DPC)
 )
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/ctex\ctex-c5size
-.clo
-File: ctex-c5size.clo 2022/07/14 v2.5.10 c5size option (CTEX)
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/ctex/ctex-c5size.cl
+o
+File: ctex-c5size.clo 2026/07/01 v2.6.1 c5size option (CTEX)
 )
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/ctex/fontset\cte
-x-fontset-fandol.def
-File: ctex-fontset-fandol.def 2022/07/14 v2.5.10 Fandol fonts definition (CTEX)
-
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/ctex/fontset/ctex-f
+ontset-fandol.def
+File: ctex-fontset-fandol.def 2026/07/01 v2.6.1 Fandol fonts definition (CTEX)
 
 Package fontspec Info: 
 (fontspec)             Script 'CJK' not explicitly supported within font
@@ -615,38 +624,35 @@ t;"
 ;"
 
 ))
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/ctex/config\ctex
-.cfg
-File: ctex.cfg 2022/07/14 v2.5.10 Configuration file (CTEX)
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/ctex/config/ctex.cf
+g
+File: ctex.cfg 2026/07/01 v2.6.1 Configuration file (CTEX)
 )
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/newtx\newtxtext.
-sty
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/newtx/newtxtext.sty
 Package: newtxtext 2024/04/01 v1.744(Michael Sharpe) latex and unicode latex su
 pport for TeXGyreTermesX
 
 `newtxtext' v1.744, 2024/04/01 Text macros taking advantage of TeXGyre Termes a
 nd its extensions (msharpe)
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/xpatch\xpatch.st
-y
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/xpatch/xpatch.sty
 Package: xpatch 2020/03/25 v0.3a Extending etoolbox patching commands
 
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbo
-x.sty
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/etoolbox/etoolbox.s
+ty
 Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
-\etb@tempcnta=\count338
+\etb@tempcnta=\count339
 ))
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.st
-y
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/xcolor/xcolor.sty
 Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
 
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\col
-or.cfg
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/graphics-cfg/color.
+cfg
 File: color.cfg 2016/01/02 v1.6 sample color configuration
 )
 Package xcolor Info: Driver file: xetex.def on input line 274.
 
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcol
-or.ltx)
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/graphics/mathcolor.
+ltx)
 Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
 Package xcolor Info: Model `RGB' extended on input line 1365.
 Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
@@ -656,105 +662,95 @@ Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
 Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
 Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
 )
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.st
-y
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/generic/iftex/iftex.sty
 Package: iftex 2024/12/12 v1.0g TeX engine tests
 )
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/xkeyval\xkeyval.
-sty
-Package: xkeyval 2022/06/16 v2.9 package option processing (HA)
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/xkeyval/xkeyval.sty
+Package: xkeyval 2025/11/04 v2.10 package option processing (HA)
 
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/generic/xkeyval\xkeyva
-l.tex
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/generic/xkeyval\xkvuti
-ls.tex
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/generic/xkeyval/xkeyval.t
+ex
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/generic/xkeyval/xkvutils.
+tex
 \XKV@toks=\toks20
 \XKV@tempa@toks=\toks21
+\XKV@tempb@toks=\toks22
 )
-\XKV@depth=\count339
+\XKV@depth=\count340
 File: xkeyval.tex 2014/12/03 v2.7a key=value parser (HA)
 ))
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/base\textcomp.st
-y
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/base/textcomp.sty
 Package: textcomp 2024/04/24 v2.1b Standard LaTeX package
 )
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/xstring\xstring.
-sty
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/generic/xstring\xstrin
-g.tex
-\xs_counta=\count340
-\xs_countb=\count341
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/generic/xstring/xstring.s
+ty
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/generic/xstring/xstring.t
+ex
+\xs_counta=\count341
+\xs_countb=\count342
 )
 Package: xstring 2023/08/22 v1.86 String manipulations (CT)
 )
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/carlisle\scalefn
-t.sty)
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/carlisle/scalefnt.s
+ty)
 LaTeX Font Info:    Setting ntxLF sub-encoding to TS1/0 on input line 24.
 LaTeX Font Info:    Setting ntxTLF sub-encoding to TS1/0 on input line 24.
 LaTeX Font Info:    Setting ntxOsF sub-encoding to TS1/0 on input line 24.
 LaTeX Font Info:    Setting ntxTOsF sub-encoding to TS1/0 on input line 24.
 
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/generic/binhex\binhex.
-tex)
-\ntx@tmpcnta=\count342
-\ntx@cnt=\count343
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/generic/kastrup/binhex.te
+x)
+\ntx@tmpcnta=\count343
+\ntx@cnt=\count344
 LaTeX Info: Redefining \oldstylenums on input line 611.
 LaTeX Info: Redefining \liningnums on input line 615.
-\tx@sixem=\dimen264
-\tx@y=\dimen265
-\tx@x=\dimen266
-\tx@tmpdima=\dimen267
-\tx@tmpdimb=\dimen268
-\tx@tmpdimc=\dimen269
-\tx@tmpdimd=\dimen270
-\tx@tmpdime=\dimen271
-\tx@tmpdimf=\dimen272
-\tx@dimA=\dimen273
-\tx@dimAA=\dimen274
-\tx@dimB=\dimen275
-\tx@dimBB=\dimen276
-\tx@dimC=\dimen277
+\tx@sixem=\dimen265
+\tx@y=\dimen266
+\tx@x=\dimen267
+\tx@tmpdima=\dimen268
+\tx@tmpdimb=\dimen269
+\tx@tmpdimc=\dimen270
+\tx@tmpdimd=\dimen271
+\tx@tmpdime=\dimen272
+\tx@tmpdimf=\dimen273
+\tx@dimA=\dimen274
+\tx@dimAA=\dimen275
+\tx@dimB=\dimen276
+\tx@dimBB=\dimen277
+\tx@dimC=\dimen278
 )
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/newtx\newtxmath.
-sty
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/newtx/newtxmath.sty
 Package: newtxmath 2024/09/22 v1.754
 
 `newtxmath' v1.754, 2024/09/22 Math macros based originally on txfonts (msharpe
 )
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.
-sty
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/amsmath/amsmath.sty
 Package: amsmath 2025/07/09 v2.17z AMS math features
 \@mathmargin=\skip70
-
 For additional information on amsmath, use the `?' option.
 
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.
-sty
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/amsmath/amstext.sty
 Package: amstext 2024/11/17 v2.01 AMS text
-
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.s
-ty
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/amsmath/amsgen.sty
 File: amsgen.sty 1999/11/30 v2.0 generic functions
-\@emptytoks=\toks22
-\ex@=\dimen278
+\@emptytoks=\toks23
+\ex@=\dimen279
 ))
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.s
-ty
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/amsmath/amsbsy.sty
 Package: amsbsy 1999/11/29 v1.2d Bold Symbols
-\pmbraise@=\dimen279
-)
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.s
-ty
+\pmbraise@=\dimen280
+) (/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/amsmath/amsopn.st
+y
 Package: amsopn 2022/04/08 v2.04 operator names
 )
-\inf@bad=\count344
+\inf@bad=\count345
 LaTeX Info: Redefining \frac on input line 233.
-\uproot@=\count345
-\leftroot@=\count346
+\uproot@=\count346
+\leftroot@=\count347
 LaTeX Info: Redefining \overline on input line 398.
 LaTeX Info: Redefining \colon on input line 409.
-\classnum@=\count347
-\DOTSCASE@=\count348
+\classnum@=\count348
+\DOTSCASE@=\count349
 LaTeX Info: Redefining \ldots on input line 495.
 LaTeX Info: Redefining \dots on input line 498.
 LaTeX Info: Redefining \cdots on input line 619.
@@ -764,49 +760,49 @@ LaTeX Info: Redefining \big on input line 721.
 LaTeX Info: Redefining \Big on input line 722.
 LaTeX Info: Redefining \bigg on input line 723.
 LaTeX Info: Redefining \Bigg on input line 724.
-\big@size=\dimen280
+\big@size=\dimen281
 LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
 LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
-\macc@depth=\count349
+\macc@depth=\count350
 LaTeX Info: Redefining \bmod on input line 904.
 LaTeX Info: Redefining \pmod on input line 909.
 LaTeX Info: Redefining \smash on input line 939.
 LaTeX Info: Redefining \relbar on input line 969.
 LaTeX Info: Redefining \Relbar on input line 970.
-\c@MaxMatrixCols=\count350
+\c@MaxMatrixCols=\count351
 \dotsspace@=\muskip17
-\c@parentequation=\count351
-\dspbrk@lvl=\count352
-\tag@help=\toks23
-\row@=\count353
-\column@=\count354
-\maxfields@=\count355
-\andhelp@=\toks24
-\eqnshift@=\dimen281
-\alignsep@=\dimen282
-\tagshift@=\dimen283
-\tagwidth@=\dimen284
-\totwidth@=\dimen285
-\lineht@=\dimen286
-\@envbody=\toks25
+\c@parentequation=\count352
+\dspbrk@lvl=\count353
+\tag@help=\toks24
+\row@=\count354
+\column@=\count355
+\maxfields@=\count356
+\andhelp@=\toks25
+\eqnshift@=\dimen282
+\alignsep@=\dimen283
+\tagshift@=\dimen284
+\tagwidth@=\dimen285
+\totwidth@=\dimen286
+\lineht@=\dimen287
+\@envbody=\toks26
 \multlinegap=\skip71
 \multlinetaggap=\skip72
-\mathdisplay@stack=\toks26
+\mathdisplay@stack=\toks27
 LaTeX Info: Redefining \[ on input line 2950.
 LaTeX Info: Redefining \] on input line 2951.
 )
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/oberdiek\centern
-ot.sty
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/oberdiek/centernot.
+sty
 Package: centernot 2016/05/16 v1.4 Centers the not symbol horizontally (HO)
 )
-\tx@cntz=\count356
+\tx@cntz=\count357
 
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/generic/binhex\binhex.
-tex)
-\tx@Isdigit=\count357
-\tx@IsAlNum=\count358
-\tx@tA=\toks27
-\tx@tB=\toks28
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/generic/kastrup/binhex.te
+x)
+\tx@Isdigit=\count358
+\tx@IsAlNum=\count359
+\tx@tA=\toks28
+\tx@tB=\toks29
 \tx@su=\read2
 
 amsthm NOT loaded
@@ -887,7 +883,7 @@ LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `bold'
 LaTeX Font Info:    Overwriting symbol font `largesymbolsTXA' in version `bold'
 
 (Font)                  U/ntxexa/m/n --> U/ntxexa/b/n on input line 679.
-\tx@sbptoks=\toks29
+\tx@sbptoks=\toks30
 LaTeX Font Info:    Redeclaring math delimiter \lfloor on input line 902.
 LaTeX Font Info:    Redeclaring math delimiter \rfloor on input line 903.
 LaTeX Font Info:    Redeclaring math delimiter \lceil on input line 904.
@@ -905,11 +901,11 @@ LaTeX Font Info:    Redeclaring math accent \vec on input line 2057.
 LaTeX Info: Redefining \Bbbk on input line 2847.
 LaTeX Info: Redefining \not on input line 2995.
 )
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/footmisc\footmis
-c.sty
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/footmisc/footmisc.s
+ty
 Package: footmisc 2025/05/09 v7.0b a miscellany of footnote facilities
-\FN@temptoken=\toks30
-\footnotemargin=\dimen287
+\FN@temptoken=\toks31
+\footnotemargin=\dimen288
 Package footmisc Info: Declaring symbol style bringhurst on input line 549.
 Package footmisc Info: Declaring symbol style chicago on input line 557.
 Package footmisc Info: Declaring symbol style wiley on input line 566.
@@ -919,62 +915,60 @@ Package footmisc Info: Declaring symbol style lamport* on input line 597.
 Package footmisc Info: Declaring symbol style lamport*-robust on input line 618
 .
 )
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/subfigure\subfig
-ure.sty
-Package: subfigure 2002/07/30 v2.1.4 subfigure package
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/subfigure/subfigure
+.sty
+Package: subfigure 2002/03/15 v2.1.5 subfigure package
 \subfigtopskip=\skip73
 \subfigcapskip=\skip74
-\subfigcaptopadj=\dimen288
+\subfigcaptopadj=\dimen289
 \subfigbottomskip=\skip75
-\subfigcapmargin=\dimen289
+\subfigcapmargin=\dimen290
 \subfiglabelskip=\skip76
-\c@subfigure=\count359
-\c@lofdepth=\count360
-\c@subtable=\count361
-\c@lotdepth=\count362
+\c@subfigure=\count360
+\c@lofdepth=\count361
+\c@subtable=\count362
+\c@lotdepth=\count363
 
 ****************************************
 * Local config file subfigure.cfg used *
 ****************************************
 
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/subfigure\subfig
-ure.cfg)
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/subfigure/subfigure
+.cfg)
 \subfig@top=\skip77
 \subfig@bottom=\skip78
-)
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty
+) (/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/url/url.sty
 \Urlmuskip=\muskip18
 Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
 )
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/multirow\multiro
-w.sty
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/multirow/multirow.s
+ty
 Package: multirow 2024/11/12 v2.9 Span multiple rows of a table
 \multirow@colwidth=\skip79
-\multirow@cntb=\count363
+\multirow@cntb=\count364
 \multirow@dima=\skip80
-\bigstrutjot=\dimen290
+\bigstrutjot=\dimen291
 )
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/tools\multicol.s
-ty
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/tools/multicol.sty
 Package: multicol 2025/10/21 v2.0b multicolumn formatting (FMi)
-\c@tracingmulticols=\count364
+\c@tracingmulticols=\count365
 \mult@box=\box69
-\multicol@leftmargin=\dimen291
-\c@unbalance=\count365
-\c@collectmore=\count366
-\doublecol@number=\count367
-\multicoltolerance=\count368
-\multicolpretolerance=\count369
-\full@width=\dimen292
-\page@free=\dimen293
-\premulticols=\dimen294
-\postmulticols=\dimen295
+\multicol@leftmargin=\dimen292
+\c@unbalance=\count366
+\c@collectmore=\count367
+\doublecol@number=\count368
+\multicoltolerance=\count369
+\multicolpretolerance=\count370
+\full@width=\dimen293
+\page@free=\dimen294
+\premulticols=\dimen295
+\postmulticols=\dimen296
 \multicolsep=\skip81
 \multicolbaselineskip=\skip82
 \partial@page=\box70
 \last@line=\box71
 \mc@boxedresult=\box72
-\maxbalancingoverflow=\dimen296
+\maxbalancingoverflow=\dimen297
 \mult@rightbox=\box73
 \mult@grightbox=\box74
 \mult@firstbox=\box75
@@ -1015,37 +1009,35 @@ Package: multicol 2025/10/21 v2.0b multicolumn formatting (FMi)
 \@tempa=\box110
 \@tempa=\box111
 \@tempa=\box112
-\c@minrows=\count370
-\c@columnbadness=\count371
-\c@finalcolumnbadness=\count372
-\last@try=\dimen297
-\multicolovershoot=\dimen298
-\multicolundershoot=\dimen299
+\c@minrows=\count371
+\c@columnbadness=\count372
+\c@finalcolumnbadness=\count373
+\last@try=\dimen298
+\multicolovershoot=\dimen299
+\multicolundershoot=\dimen300
 \mult@nat@firstbox=\box113
 \colbreak@box=\box114
-\mc@col@check@num=\count373
-\g__mc_curr_col_int=\count374
-)
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/amscls\amsthm.st
-y
+\mc@col@check@num=\count374
+\g__mc_curr_col_int=\count375
+) (/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/amscls/amsthm.sty
 Package: amsthm 2020/05/29 v2.20.6
-\thm@style=\toks31
-\thm@bodyfont=\toks32
-\thm@headfont=\toks33
-\thm@notefont=\toks34
-\thm@headpunct=\toks35
+\thm@style=\toks32
+\thm@bodyfont=\toks33
+\thm@headfont=\toks34
+\thm@notefont=\toks35
+\thm@headpunct=\toks36
 \thm@preskip=\skip83
 \thm@postskip=\skip84
 \thm@headsep=\skip85
-\dth@everypar=\toks36
+\dth@everypar=\toks37
 LaTeX Info: Redefining \textsquare on input line 427.
 )
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb
-.sty
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/amsfonts/amssymb.st
+y
 Package: amssymb 2013/01/14 v3.01 AMS font symbols
 
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfont
-s.sty
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/amsfonts/amsfonts.s
+ty
 Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
 \symAMSa=\mathgroup8
 \symAMSb=\mathgroup9
@@ -1269,37 +1261,36 @@ LaTeX Font Info:    Redeclaring math symbol \varkappa on input line 260.
 LaTeX Font Info:    Redeclaring math symbol \hslash on input line 262.
 LaTeX Font Info:    Redeclaring math symbol \backepsilon on input line 265.
 )
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktab
-s.sty
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/booktabs/booktabs.s
+ty
 Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
-\heavyrulewidth=\dimen300
-\lightrulewidth=\dimen301
-\cmidrulewidth=\dimen302
-\belowrulesep=\dimen303
-\belowbottomsep=\dimen304
-\aboverulesep=\dimen305
-\abovetopsep=\dimen306
-\cmidrulesep=\dimen307
-\cmidrulekern=\dimen308
-\defaultaddspace=\dimen309
-\@cmidla=\count375
-\@cmidlb=\count376
-\@aboverulesep=\dimen310
-\@belowrulesep=\dimen311
-\@thisruleclass=\count377
-\@lastruleclass=\count378
-\@thisrulewidth=\dimen312
-)
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/float\float.sty
+\heavyrulewidth=\dimen301
+\lightrulewidth=\dimen302
+\cmidrulewidth=\dimen303
+\belowrulesep=\dimen304
+\belowbottomsep=\dimen305
+\aboverulesep=\dimen306
+\abovetopsep=\dimen307
+\cmidrulesep=\dimen308
+\cmidrulekern=\dimen309
+\defaultaddspace=\dimen310
+\@cmidla=\count376
+\@cmidlb=\count377
+\@aboverulesep=\dimen311
+\@belowrulesep=\dimen312
+\@thisruleclass=\count378
+\@lastruleclass=\count379
+\@thisrulewidth=\dimen313
+) (/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/float/float.sty
 Package: float 2001/11/08 v1.3d Float enhancements (AL)
-\c@float@type=\count379
-\float@exts=\toks37
+\c@float@type=\count380
+\float@exts=\toks38
 \float@box=\box115
-\@float@everytoks=\toks38
+\@float@everytoks=\toks39
 \@floatcapt=\box116
 )
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/fancyhdr\fancyhd
-r.sty
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/fancyhdr/fancyhdr.s
+ty
 Package: fancyhdr 2025/02/07 v5.2 Extensive control of page headers and footers
 
 \f@nch@headwidth=\skip86
@@ -1316,23 +1307,22 @@ Package: fancyhdr 2025/02/07 v5.2 Extensive control of page headers and footers
 \f@nch@widthL=\skip97
 \f@nch@widthC=\skip98
 \f@nch@widthR=\skip99
-\@temptokenb=\toks39
+\@temptokenb=\toks40
 )
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption.
-sty
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/caption/caption.sty
 Package: caption 2023/08/05 v3.6o Customizing captions (AR)
 
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption3
-.sty
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/caption/caption3.st
+y
 Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
-\caption@tempdima=\dimen313
-\captionmargin=\dimen314
-\caption@leftmargin=\dimen315
-\caption@rightmargin=\dimen316
-\caption@width=\dimen317
-\caption@indent=\dimen318
-\caption@parindent=\dimen319
-\caption@hangindent=\dimen320
+\caption@tempdima=\dimen314
+\captionmargin=\dimen315
+\caption@leftmargin=\dimen316
+\caption@rightmargin=\dimen317
+\caption@width=\dimen318
+\caption@indent=\dimen319
+\caption@parindent=\dimen320
+\caption@hangindent=\dimen321
 Package caption Info: Unknown document class (or package),
 (caption)             standard defaults will be used.
 Package caption Info: \@makecaption = \long macro:#1#2->\let \@conttempa \relax
@@ -1356,60 +1346,63 @@ Package caption Warning: Unknown document class (or package),
 (caption)                standard defaults will be used.
 See the caption package documentation for explanation.
 
-\c@caption@flags=\count380
-\c@continuedfloat=\count381
+\c@caption@flags=\count381
+\c@continuedfloat=\count382
 Package caption Info: float package is loaded.
 Package caption Info: picins package is loaded.
 Package caption Info: subfigure package is loaded.
 )
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/sttools\stfloats
-.sty
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/sttools/stfloats.st
+y
 Package: stfloats 2025/06/18 v3.4 Improve float mechanism and baselineskip sett
 ings
-\@dblbotnum=\count382
-\c@dblbotnumber=\count383
+\@dblbotnum=\count383
+\c@dblbotnumber=\count384
 )
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/comment\comment.
-sty
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/comment/comment.sty
 \CommentStream=\write3
- Excluding comment 'comment')
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/listings\listing
-s.sty
-\lst@mode=\count384
+Excluding comment 'comment')
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/listings/listings.s
+ty
+\lst@mode=\count385
 \lst@gtempboxa=\box117
-\lst@token=\toks40
-\lst@length=\count385
-\lst@currlwidth=\dimen321
-\lst@column=\count386
-\lst@pos=\count387
-\lst@lostspace=\dimen322
-\lst@width=\dimen323
-\lst@newlines=\count388
-\lst@lineno=\count389
-\lst@maxwidth=\dimen324
+\lst@token=\toks41
+\lst@length=\count386
+\lst@currlwidth=\dimen322
+\lst@column=\count387
+\lst@pos=\count388
+\lst@lostspace=\dimen323
+\lst@width=\dimen324
+\lst@newlines=\count389
+\lst@lineno=\count390
+\lst@maxwidth=\dimen325
 
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstpatc
-h.sty
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/listings/lstpatch.s
+ty
 File: lstpatch.sty 2025/11/14 1.11b (Carsten Heinz)
 )
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstmisc
-.sty
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/listings/lstmisc.st
+y
 File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
-\c@lstnumber=\count390
-\lst@skipnumbers=\count391
+\c@lstnumber=\count391
+\lst@skipnumbers=\count392
 \lst@framebox=\box118
 )
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/listings\listing
-s.cfg
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/listings/listings.c
+fg
 File: listings.cfg 2025/11/14 1.11b listings configuration
 ))
 Package: listings 2025/11/14 1.11b (Carsten Heinz)
 
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/xelatex/xecjk\xeCJK-li
-stings.sty
-Package: xeCJK-listings 2022/08/05 v3.9.1 xeCJK patch file for listings
-\l__xeCJK_listings_max_char_int=\count392
-\l__xeCJK_listings_flag_int=\count393
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/xelatex/xecjk/xeCJK-listi
+ngs.sty
+
+LaTeX Warning: You have requested release `2026/06/01' of LaTeX,
+               but only release `2025-11-01' is available.
+
+Package: xeCJK-listings 2026/07/01 v3.10.1 xeCJK patch file for listings
+\l__xeCJK_listings_max_char_int=\count393
+\l__xeCJK_listings_flag_int=\count394
 )
 ==> First Aid for listings.sty no longer applied!
     Expected:
@@ -1418,58 +1411,57 @@ Package: xeCJK-listings 2022/08/05 v3.9.1 xeCJK patch file for listings
         2025/11/14 1.11b (Carsten Heinz)
     so I'm assuming it got fixed.
 
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/algorithms\algor
-ithm.sty
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/algorithms/algorith
+m.sty
 Invalid UTF-8 byte or sequence at line 11 replaced by U+FFFD.
 Package: algorithm 2009/08/24 v0.1 Document Style `algorithm' - floating enviro
 nment
-\@float@every@algorithm=\toks41
-\c@algorithm=\count394
+\@float@every@algorithm=\toks42
+\c@algorithm=\count395
 )
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/algorithms\algor
-ithmic.sty
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/algorithms/algorith
+mic.sty
 Invalid UTF-8 byte or sequence at line 11 replaced by U+FFFD.
 Package: algorithmic 2009/08/24 v0.1 Document Style `algorithmic'
-\c@ALC@unique=\count395
-\c@ALC@line=\count396
-\c@ALC@rem=\count397
-\c@ALC@depth=\count398
+\c@ALC@unique=\count396
+\c@ALC@line=\count397
+\c@ALC@rem=\count398
+\c@ALC@depth=\count399
 \ALC@tlm=\skip100
 \algorithmicindent=\skip101
 )
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/sttools\cuted.st
-y
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/sttools/cuted.sty
 Package: cuted 2025/12/15 v2.10 Mixing onecolumn and twocolumn modes (ST)
-\At@ViperColsBreak=\toks42
-\preCutedStrip=\toks43
-\postCutedStrip=\toks44
+\At@ViperColsBreak=\toks43
+\preCutedStrip=\toks44
+\postCutedStrip=\toks45
 \cuted@@tempbox@a=\box119
 \cuted@@tempbox@c=\box120
 \cuted@@tempbox@var=\box121
 \cuted@@varbox@a=\box122
 \cuted@@varbox@c=\box123
-\cuted@@tempdim@spread=\dimen325
-\cuted@@tempdim@a=\dimen326
-\cuted@@tempdim@b=\dimen327
-\ht@hold@viper=\dimen328
-\ht@viper=\dimen329
-\var@@pagediscards@ht=\dimen330
+\cuted@@tempdim@spread=\dimen326
+\cuted@@tempdim@a=\dimen327
+\cuted@@tempdim@b=\dimen328
+\ht@hold@viper=\dimen329
+\ht@viper=\dimen330
+\var@@pagediscards@ht=\dimen331
 \stripsep=\skip102
-\viper@penalty=\count399
-\strip@page@discards=\dimen331
-) (captionhack.sty) (gbt7714.sty
+\viper@penalty=\count400
+\strip@page@discards=\dimen332
+)
+(./captionhack.sty) (./gbt7714.sty
 Package: gbt7714 2022/10/03 v2.1.5 GB/T 7714 BibTeX Style
 
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/natbib\natbib.st
-y
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/natbib/natbib.sty
 Package: natbib 2010/09/13 8.31b (PWD, AO)
 \bibhang=\skip103
 \bibsep=\skip104
 LaTeX Info: Redefining \cite on input line 694.
-\c@NAT@ctr=\count400
+\c@NAT@ctr=\count401
 ))
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/newtx\TeXGyreTer
-mesX.fontspec)
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/newtx/TeXGyreTermes
+X.fontspec)
 
 Package fontspec Info: 
 (fontspec)             TeXGyreTermesX-Regular scale = 1.
@@ -1576,72 +1568,69 @@ language=dflt;-ss05;+tnum;+lnum;+smcp;+pcap;mapping=tex-text;"
 ;language=dflt;-ss05;+tnum;+lnum;+smcp;+pcap;mapping=tex-text;"
 
 LaTeX Font Info:    Font shape `TU/TeXGyreTermesX(0)/m/n' will be
-(Font)              scaled to size 10.53937pt on input line 81.
+(Font)              scaled to size 10.53937pt on input line 88.
 
 
 LaTeX Warning: Unused global option(s):
     [10.5pt,journal].
 
-(paper.aux)
+(./paper.aux)
 \openout1 = `paper.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/ntxmi/m/it on input line 81.
+LaTeX Font Info:    Checking defaults for OML/ntxmi/m/it on input line 88.
 LaTeX Font Info:    Trying to load font information for OML+ntxmi on input line
- 81.
+ 88.
 
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/newtx\omlntxmi.f
-d
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/newtx/omlntxmi.fd
 File: omlntxmi.fd 2015/08/25 Fontinst v1.933 font definitions for OML/ntxmi.
 )
-LaTeX Font Info:    ... okay on input line 81.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 81.
-LaTeX Font Info:    ... okay on input line 81.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 81.
-LaTeX Font Info:    ... okay on input line 81.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 81.
-LaTeX Font Info:    ... okay on input line 81.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 81.
-LaTeX Font Info:    ... okay on input line 81.
-LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 81.
-LaTeX Font Info:    ... okay on input line 81.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 81.
-LaTeX Font Info:    ... okay on input line 81.
-LaTeX Font Info:    Checking defaults for U/ntxexa/m/n on input line 81.
+LaTeX Font Info:    ... okay on input line 88.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 88.
+LaTeX Font Info:    ... okay on input line 88.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 88.
+LaTeX Font Info:    ... okay on input line 88.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 88.
+LaTeX Font Info:    ... okay on input line 88.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 88.
+LaTeX Font Info:    ... okay on input line 88.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 88.
+LaTeX Font Info:    ... okay on input line 88.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 88.
+LaTeX Font Info:    ... okay on input line 88.
+LaTeX Font Info:    Checking defaults for U/ntxexa/m/n on input line 88.
 LaTeX Font Info:    Trying to load font information for U+ntxexa on input line 
-81.
+88.
 
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/newtx\untxexa.fd
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/newtx/untxexa.fd
 File: untxexa.fd 2012/04/16 Fontinst v1.933 font definitions for U/ntxexa.
 )
-LaTeX Font Info:    ... okay on input line 81.
-LaTeX Font Info:    Checking defaults for LMS/ntxsy/m/n on input line 81.
+LaTeX Font Info:    ... okay on input line 88.
+LaTeX Font Info:    Checking defaults for LMS/ntxsy/m/n on input line 88.
 LaTeX Font Info:    Trying to load font information for LMS+ntxsy on input line
- 81.
+ 88.
 
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/newtx\lmsntxsy.f
-d
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/newtx/lmsntxsy.fd
 File: lmsntxsy.fd 2016/07/02 Fontinst v1.933 font definitions for LMS/ntxsy.
 )
-LaTeX Font Info:    ... okay on input line 81.
-LaTeX Font Info:    Checking defaults for LMX/ntxexx/m/n on input line 81.
+LaTeX Font Info:    ... okay on input line 88.
+LaTeX Font Info:    Checking defaults for LMX/ntxexx/m/n on input line 88.
 LaTeX Font Info:    Trying to load font information for LMX+ntxexx on input lin
-e 81.
+e 88.
 
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/newtx\lmxntxexx.
-fd
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/newtx/lmxntxexx.fd
 File: lmxntxexx.fd 2016/07/03 Fontinst v1.933 font definitions for LMX/ntxexx.
 )
-LaTeX Font Info:    ... okay on input line 81.
-LaTeX Info: Command `\dddot' is already robust on input line 81.
-LaTeX Info: Command `\ddddot' is already robust on input line 81.
+LaTeX Font Info:    ... okay on input line 88.
+LaTeX Info: Command `\dddot' is already robust on input line 88.
+LaTeX Info: Command `\ddddot' is already robust on input line 88.
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: listings package is loaded.
 Package caption Info: End \AtBeginDocument code.
-\c@lstlisting=\count401
+\c@lstlisting=\count402
 LaTeX Font Info:    Font shape `TU/TeXGyreTermesX(0)/m/n' will be
-(Font)              scaled to size 9.03374pt on input line 101.
+(Font)              scaled to size 9.03374pt on input line 108.
 LaTeX Font Info:    Font shape `TU/TeXGyreTermesX(0)/m/n' will be
-(Font)              scaled to size 22.08249pt on input line 107.
+(Font)              scaled to size 22.08249pt on input line 114.
 
 Package fontspec Info: 
 (fontspec)             Script 'CJK' not explicitly supported within font
@@ -1680,9 +1669,9 @@ ldFont={FandolHei-Bold}].
 lt;-ss05;mapping=tex-text;"
 
 LaTeX Font Info:    Font shape `TU/FandolHei-Regular(0)/m/n' will be
-(Font)              scaled to size 22.08249pt on input line 107.
+(Font)              scaled to size 22.08249pt on input line 114.
 LaTeX Font Info:    Font shape `TU/TeXGyreTermesX(0)/m/n' will be
-(Font)              scaled to size 14.05249pt on input line 111.
+(Font)              scaled to size 14.05249pt on input line 118.
 
 Package fontspec Info: 
 (fontspec)             Script 'CJK' not explicitly supported within font
@@ -1714,212 +1703,210 @@ Package fontspec Info:
 e=dflt;-ss05;mapping=tex-text;"
 
 LaTeX Font Info:    Font shape `TU/FandolFang-Regular(0)/m/n' will be
-(Font)              scaled to size 14.05249pt on input line 111.
+(Font)              scaled to size 14.05249pt on input line 118.
 LaTeX Font Info:    Trying to load font information for OT1+minntx on input lin
-e 111.
-
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/newtx\ot1minntx.
-fd
+e 118.
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/newtx/ot1minntx.fd
 File: ot1minntx.fd 2023/09/09 v1.1 font definition file for OT1/minntx
 )
 LaTeX Font Info:    Font shape `OT1/minntx/m/n' will be
-(Font)              scaled to size 14.05249pt on input line 111.
+(Font)              scaled to size 14.05249pt on input line 118.
 LaTeX Font Info:    Font shape `OT1/minntx/m/n' will be
-(Font)              scaled to size 10.53937pt on input line 111.
+(Font)              scaled to size 10.53937pt on input line 118.
 LaTeX Font Info:    Font shape `OT1/minntx/m/n' will be
-(Font)              scaled to size 7.52812pt on input line 111.
+(Font)              scaled to size 7.52812pt on input line 118.
 LaTeX Font Info:    Font shape `OML/ntxmi/m/it' will be
-(Font)              scaled to size 14.05249pt on input line 111.
+(Font)              scaled to size 14.05249pt on input line 118.
 LaTeX Font Info:    Font shape `OML/ntxmi/m/it' will be
-(Font)              scaled to size 10.53937pt on input line 111.
+(Font)              scaled to size 10.53937pt on input line 118.
 LaTeX Font Info:    Font shape `OML/ntxmi/m/it' will be
-(Font)              scaled to size 7.52812pt on input line 111.
+(Font)              scaled to size 7.52812pt on input line 118.
 LaTeX Font Info:    Font shape `LMS/ntxsy/m/n' will be
-(Font)              scaled to size 14.05249pt on input line 111.
+(Font)              scaled to size 14.05249pt on input line 118.
 LaTeX Font Info:    Font shape `LMS/ntxsy/m/n' will be
-(Font)              scaled to size 10.53937pt on input line 111.
+(Font)              scaled to size 10.53937pt on input line 118.
 LaTeX Font Info:    Font shape `LMS/ntxsy/m/n' will be
-(Font)              scaled to size 7.52812pt on input line 111.
+(Font)              scaled to size 7.52812pt on input line 118.
 LaTeX Font Info:    Font shape `LMX/ntxexx/m/n' will be
-(Font)              scaled to size 14.05249pt on input line 111.
+(Font)              scaled to size 14.05249pt on input line 118.
 LaTeX Font Info:    Font shape `LMX/ntxexx/m/n' will be
-(Font)              scaled to size 10.53937pt on input line 111.
+(Font)              scaled to size 10.53937pt on input line 118.
 LaTeX Font Info:    Font shape `LMX/ntxexx/m/n' will be
-(Font)              scaled to size 7.52812pt on input line 111.
+(Font)              scaled to size 7.52812pt on input line 118.
 LaTeX Font Info:    Trying to load font information for U+ntxmia on input line 
-111.
-
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/newtx\untxmia.fd
+118.
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/newtx/untxmia.fd
 File: untxmia.fd 2024/04/09 Fontinst v1.933 font definitions for U/ntxmia.
 )
 LaTeX Font Info:    Font shape `U/ntxmia/m/it' will be
-(Font)              scaled to size 14.05249pt on input line 111.
+(Font)              scaled to size 14.05249pt on input line 118.
 LaTeX Font Info:    Font shape `U/ntxmia/m/it' will be
-(Font)              scaled to size 10.53937pt on input line 111.
+(Font)              scaled to size 10.53937pt on input line 118.
 LaTeX Font Info:    Font shape `U/ntxmia/m/it' will be
-(Font)              scaled to size 7.52812pt on input line 111.
+(Font)              scaled to size 7.52812pt on input line 118.
 LaTeX Font Info:    Trying to load font information for U+ntxsym on input line 
-111.
+118.
 
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/newtx\untxsym.fd
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/newtx/untxsym.fd
 File: untxsym.fd 2023/08/16 Fontinst v1.933 font definitions for U/ntxsym.
 )
 LaTeX Font Info:    Font shape `U/ntxsym/m/n' will be
-(Font)              scaled to size 14.05249pt on input line 111.
+(Font)              scaled to size 14.05249pt on input line 118.
 LaTeX Font Info:    Font shape `U/ntxsym/m/n' will be
-(Font)              scaled to size 10.53937pt on input line 111.
+(Font)              scaled to size 10.53937pt on input line 118.
 LaTeX Font Info:    Font shape `U/ntxsym/m/n' will be
-(Font)              scaled to size 7.52812pt on input line 111.
+(Font)              scaled to size 7.52812pt on input line 118.
 LaTeX Font Info:    Trying to load font information for U+ntxsyc on input line 
-111.
+118.
 
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/newtx\untxsyc.fd
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/newtx/untxsyc.fd
 File: untxsyc.fd 2012/04/12 Fontinst v1.933 font definitions for U/ntxsyc.
 )
 LaTeX Font Info:    Font shape `U/ntxsyc/m/n' will be
-(Font)              scaled to size 14.05249pt on input line 111.
+(Font)              scaled to size 14.05249pt on input line 118.
 LaTeX Font Info:    Font shape `U/ntxsyc/m/n' will be
-(Font)              scaled to size 10.53937pt on input line 111.
+(Font)              scaled to size 10.53937pt on input line 118.
 LaTeX Font Info:    Font shape `U/ntxsyc/m/n' will be
-(Font)              scaled to size 7.52812pt on input line 111.
+(Font)              scaled to size 7.52812pt on input line 118.
 LaTeX Font Info:    Font shape `U/ntxexa/m/n' will be
-(Font)              scaled to size 14.05249pt on input line 111.
+(Font)              scaled to size 14.05249pt on input line 118.
 LaTeX Font Info:    Font shape `U/ntxexa/m/n' will be
-(Font)              scaled to size 10.53937pt on input line 111.
+(Font)              scaled to size 10.53937pt on input line 118.
 LaTeX Font Info:    Font shape `U/ntxexa/m/n' will be
-(Font)              scaled to size 7.52812pt on input line 111.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 111
+(Font)              scaled to size 7.52812pt on input line 118.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 118
 .
 
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 111
+LaTeX Font Info:    Trying to load font information for U+msb on input line 118
 .
 
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
 LaTeX Font Info:    Font shape `OT1/minntx/m/n' will be
-(Font)              scaled to size 7.0pt on input line 115.
+(Font)              scaled to size 7.0pt on input line 122.
 LaTeX Font Info:    Font shape `OT1/minntx/m/n' will be
-(Font)              scaled to size 5.0pt on input line 115.
+(Font)              scaled to size 5.0pt on input line 122.
 LaTeX Font Info:    Font shape `OML/ntxmi/m/it' will be
-(Font)              scaled to size 7.0pt on input line 115.
+(Font)              scaled to size 7.0pt on input line 122.
 LaTeX Font Info:    Font shape `OML/ntxmi/m/it' will be
-(Font)              scaled to size 5.0pt on input line 115.
+(Font)              scaled to size 5.0pt on input line 122.
 LaTeX Font Info:    Font shape `LMS/ntxsy/m/n' will be
-(Font)              scaled to size 7.0pt on input line 115.
+(Font)              scaled to size 7.0pt on input line 122.
 LaTeX Font Info:    Font shape `LMS/ntxsy/m/n' will be
-(Font)              scaled to size 5.0pt on input line 115.
+(Font)              scaled to size 5.0pt on input line 122.
 LaTeX Font Info:    Font shape `LMX/ntxexx/m/n' will be
-(Font)              scaled to size 7.0pt on input line 115.
+(Font)              scaled to size 7.0pt on input line 122.
 LaTeX Font Info:    Font shape `LMX/ntxexx/m/n' will be
-(Font)              scaled to size 5.0pt on input line 115.
+(Font)              scaled to size 5.0pt on input line 122.
 LaTeX Font Info:    Font shape `U/ntxmia/m/it' will be
-(Font)              scaled to size 7.0pt on input line 115.
+(Font)              scaled to size 7.0pt on input line 122.
 LaTeX Font Info:    Font shape `U/ntxmia/m/it' will be
-(Font)              scaled to size 5.0pt on input line 115.
+(Font)              scaled to size 5.0pt on input line 122.
 LaTeX Font Info:    Font shape `U/ntxsym/m/n' will be
-(Font)              scaled to size 7.0pt on input line 115.
+(Font)              scaled to size 7.0pt on input line 122.
 LaTeX Font Info:    Font shape `U/ntxsym/m/n' will be
-(Font)              scaled to size 5.0pt on input line 115.
+(Font)              scaled to size 5.0pt on input line 122.
 LaTeX Font Info:    Font shape `U/ntxsyc/m/n' will be
-(Font)              scaled to size 7.0pt on input line 115.
+(Font)              scaled to size 7.0pt on input line 122.
 LaTeX Font Info:    Font shape `U/ntxsyc/m/n' will be
-(Font)              scaled to size 5.0pt on input line 115.
+(Font)              scaled to size 5.0pt on input line 122.
 LaTeX Font Info:    Font shape `U/ntxexa/m/n' will be
-(Font)              scaled to size 7.0pt on input line 115.
+(Font)              scaled to size 7.0pt on input line 122.
 LaTeX Font Info:    Font shape `U/ntxexa/m/n' will be
-(Font)              scaled to size 5.0pt on input line 115.
+(Font)              scaled to size 5.0pt on input line 122.
 LaTeX Font Info:    Font shape `TU/FandolHei-Regular(0)/m/n' will be
-(Font)              scaled to size 10.53937pt on input line 123.
+(Font)              scaled to size 10.53937pt on input line 130.
 LaTeX Font Info:    Font shape `TU/TeXGyreTermesX(0)/m/n' will be
-(Font)              scaled to size 16.06pt on input line 136.
+(Font)              scaled to size 16.06pt on input line 143.
 LaTeX Font Info:    Font shape `TU/TeXGyreTermesX(0)/b/n' will be
-(Font)              scaled to size 16.06pt on input line 136.
+(Font)              scaled to size 16.06pt on input line 143.
 LaTeX Font Info:    Font shape `OT1/minntx/m/n' will be
-(Font)              scaled to size 9.03374pt on input line 140.
+(Font)              scaled to size 9.03374pt on input line 147.
 LaTeX Font Info:    Font shape `OT1/minntx/m/n' will be
-(Font)              scaled to size 6.0pt on input line 140.
+(Font)              scaled to size 6.0pt on input line 147.
 LaTeX Font Info:    Font shape `OML/ntxmi/m/it' will be
-(Font)              scaled to size 9.03374pt on input line 140.
+(Font)              scaled to size 9.03374pt on input line 147.
 LaTeX Font Info:    Font shape `OML/ntxmi/m/it' will be
-(Font)              scaled to size 6.0pt on input line 140.
+(Font)              scaled to size 6.0pt on input line 147.
 LaTeX Font Info:    Font shape `LMS/ntxsy/m/n' will be
-(Font)              scaled to size 9.03374pt on input line 140.
+(Font)              scaled to size 9.03374pt on input line 147.
 LaTeX Font Info:    Font shape `LMS/ntxsy/m/n' will be
-(Font)              scaled to size 6.0pt on input line 140.
+(Font)              scaled to size 6.0pt on input line 147.
 LaTeX Font Info:    Font shape `LMX/ntxexx/m/n' will be
-(Font)              scaled to size 9.03374pt on input line 140.
+(Font)              scaled to size 9.03374pt on input line 147.
 LaTeX Font Info:    Font shape `LMX/ntxexx/m/n' will be
-(Font)              scaled to size 6.0pt on input line 140.
+(Font)              scaled to size 6.0pt on input line 147.
 LaTeX Font Info:    Font shape `U/ntxmia/m/it' will be
-(Font)              scaled to size 9.03374pt on input line 140.
+(Font)              scaled to size 9.03374pt on input line 147.
 LaTeX Font Info:    Font shape `U/ntxmia/m/it' will be
-(Font)              scaled to size 6.0pt on input line 140.
+(Font)              scaled to size 6.0pt on input line 147.
 LaTeX Font Info:    Font shape `U/ntxsym/m/n' will be
-(Font)              scaled to size 9.03374pt on input line 140.
+(Font)              scaled to size 9.03374pt on input line 147.
 LaTeX Font Info:    Font shape `U/ntxsym/m/n' will be
-(Font)              scaled to size 6.0pt on input line 140.
+(Font)              scaled to size 6.0pt on input line 147.
 LaTeX Font Info:    Font shape `U/ntxsyc/m/n' will be
-(Font)              scaled to size 9.03374pt on input line 140.
+(Font)              scaled to size 9.03374pt on input line 147.
 LaTeX Font Info:    Font shape `U/ntxsyc/m/n' will be
-(Font)              scaled to size 6.0pt on input line 140.
+(Font)              scaled to size 6.0pt on input line 147.
 LaTeX Font Info:    Font shape `U/ntxexa/m/n' will be
-(Font)              scaled to size 9.03374pt on input line 140.
+(Font)              scaled to size 9.03374pt on input line 147.
 LaTeX Font Info:    Font shape `U/ntxexa/m/n' will be
-(Font)              scaled to size 6.0pt on input line 140.
+(Font)              scaled to size 6.0pt on input line 147.
 LaTeX Font Info:    Font shape `TU/TeXGyreTermesX(0)/b/n' will be
-(Font)              scaled to size 10.53937pt on input line 146.
- [1
+(Font)              scaled to size 10.53937pt on input line 153.
+
+[1
 
 
 ]
 LaTeX Font Info:    Font shape `TU/TeXGyreTermesX(0)/m/n' will be
-(Font)              scaled to size 12.045pt on input line 162.
+(Font)              scaled to size 12.045pt on input line 169.
 LaTeX Font Info:    Font shape `TU/TeXGyreTermesX(0)/b/n' will be
-(Font)              scaled to size 12.045pt on input line 162.
+(Font)              scaled to size 12.045pt on input line 169.
 LaTeX Font Info:    Font shape `TU/FandolHei-Regular(0)/b/n' will be
-(Font)              scaled to size 12.045pt on input line 162.
+(Font)              scaled to size 12.045pt on input line 169.
 LaTeX Font Info:    Font shape `TU/TeXGyreTermesX(0)/m/n' will be
-(Font)              scaled to size 7.0pt on input line 195.
+(Font)              scaled to size 7.0pt on input line 202.
 LaTeX Font Info:    Font shape `OT1/minntx/m/n' will be
-(Font)              scaled to size 7.3pt on input line 195.
+(Font)              scaled to size 7.3pt on input line 202.
 LaTeX Font Info:    Font shape `OT1/minntx/m/n' will be
-(Font)              scaled to size 5.5pt on input line 195.
+(Font)              scaled to size 5.5pt on input line 202.
 LaTeX Font Info:    Font shape `OML/ntxmi/m/it' will be
-(Font)              scaled to size 7.3pt on input line 195.
+(Font)              scaled to size 7.3pt on input line 202.
 LaTeX Font Info:    Font shape `OML/ntxmi/m/it' will be
-(Font)              scaled to size 5.5pt on input line 195.
+(Font)              scaled to size 5.5pt on input line 202.
 LaTeX Font Info:    Font shape `LMS/ntxsy/m/n' will be
-(Font)              scaled to size 7.3pt on input line 195.
+(Font)              scaled to size 7.3pt on input line 202.
 LaTeX Font Info:    Font shape `LMS/ntxsy/m/n' will be
-(Font)              scaled to size 5.5pt on input line 195.
+(Font)              scaled to size 5.5pt on input line 202.
 LaTeX Font Info:    Font shape `LMX/ntxexx/m/n' will be
-(Font)              scaled to size 7.3pt on input line 195.
+(Font)              scaled to size 7.3pt on input line 202.
 LaTeX Font Info:    Font shape `LMX/ntxexx/m/n' will be
-(Font)              scaled to size 5.5pt on input line 195.
+(Font)              scaled to size 5.5pt on input line 202.
 LaTeX Font Info:    Font shape `U/ntxmia/m/it' will be
-(Font)              scaled to size 7.3pt on input line 195.
+(Font)              scaled to size 7.3pt on input line 202.
 LaTeX Font Info:    Font shape `U/ntxmia/m/it' will be
-(Font)              scaled to size 5.5pt on input line 195.
+(Font)              scaled to size 5.5pt on input line 202.
 LaTeX Font Info:    Font shape `U/ntxsym/m/n' will be
-(Font)              scaled to size 7.3pt on input line 195.
+(Font)              scaled to size 7.3pt on input line 202.
 LaTeX Font Info:    Font shape `U/ntxsym/m/n' will be
-(Font)              scaled to size 5.5pt on input line 195.
+(Font)              scaled to size 5.5pt on input line 202.
 LaTeX Font Info:    Font shape `U/ntxsyc/m/n' will be
-(Font)              scaled to size 7.3pt on input line 195.
+(Font)              scaled to size 7.3pt on input line 202.
 LaTeX Font Info:    Font shape `U/ntxsyc/m/n' will be
-(Font)              scaled to size 5.5pt on input line 195.
+(Font)              scaled to size 5.5pt on input line 202.
 LaTeX Font Info:    Font shape `U/ntxexa/m/n' will be
-(Font)              scaled to size 7.3pt on input line 195.
+(Font)              scaled to size 7.3pt on input line 202.
 LaTeX Font Info:    Font shape `U/ntxexa/m/n' will be
-(Font)              scaled to size 5.5pt on input line 195.
+(Font)              scaled to size 5.5pt on input line 202.
 LaTeX Font Info:    Font shape `TU/TeXGyreTermesX(0)/m/n' will be
-(Font)              scaled to size 5.5pt on input line 195.
+(Font)              scaled to size 5.5pt on input line 202.
 
-Underfull \vbox (badness 5504) has occurred while \output is active []
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 Overfull \vbox (6.49872pt too high) has occurred while \output is active []
@@ -1927,9 +1914,9 @@ Overfull \vbox (6.49872pt too high) has occurred while \output is active []
 
 [2]
 LaTeX Font Info:    Font shape `TU/TeXGyreTermesX(0)/b/n' will be
-(Font)              scaled to size 9.03374pt on input line 239.
+(Font)              scaled to size 9.03374pt on input line 246.
 LaTeX Font Info:    Font shape `TU/FandolHei-Regular(0)/m/n' will be
-(Font)              scaled to size 9.03374pt on input line 267.
+(Font)              scaled to size 9.03374pt on input line 274.
 
 Overfull \hbox (1.75656pt too wide) has occurred while \output is active
 [] 
@@ -1940,14 +1927,6 @@ Overfull \vbox (6.43547pt too high) has occurred while \output is active []
 
 
 [3]
-Overfull \vbox (6.49872pt too high) has occurred while \output is active []
-
-
-[4]
-(C:\Users\v-binhanchen\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang
-1.sty
-File: lstlang1.sty 2025/11/14 1.11b listings language file
-)
 
 Package fontspec Info: 
 (fontspec)             Script 'CJK' not explicitly supported within font
@@ -1959,8 +1938,43 @@ Package fontspec Info:
 Package fontspec Info: 
 (fontspec)             FandolFang-Regular scale = 1.
 
+
+Overfull \hbox (53.45331pt too wide) in paragraph at lines 318--319
+[]\TU/FandolSong-Regular(0)/m/n/10.53937 代 码 生 成 模 块 的 核 心 实 现 位 于 \TU/lmtt/m/n
+/10.53937 code_examples/build_prompt.py \TU/FandolSong-Regular(0)/m/n/10.53937 
+和 \TU/lmtt/m/n/10.53937 code_examples/run_real_experiments.py\TU/FandolSong-Reg
+ular(0)/m/n/10.53937 。|
+ []
+
+
+Overfull \hbox (66.33484pt too wide) in paragraph at lines 318--319
+\TU/FandolSong-Regular(0)/m/n/10.53937 其 中，| \TU/lmtt/m/n/10.53937 build_prompt
+.py \TU/FandolSong-Regular(0)/m/n/10.53937 负 责 将 用 户 请 求、|  参 考 代 码 片 段 和 项 目 风
+ 格 说 明 组 织 为 结 构 化 \TU/TeXGyreTermesX(0)/m/n/10.53937 Prompt\TU/FandolSong-Regu
+lar(0)/m/n/10.53937 ；| \TU/lmtt/m/n/10.53937 run_real_experiments.py
+ []
+
+
+Overfull \vbox (6.49872pt too high) has occurred while \output is active []
+
+
+[4]
+Overfull \hbox (26.20178pt too wide) in paragraph at lines 322--323
+[]\TU/FandolSong-Regular(0)/b/n/10.53937 步 骤 \TU/TeXGyreTermesX(0)/b/n/10.53937
+ 2\TU/FandolSong-Regular(0)/b/n/10.53937 ：| \TU/TeXGyreTermesX(0)/b/n/10.53937 
+Prompt \TU/FandolSong-Regular(0)/b/n/10.53937 构 建\TU/FandolSong-Regular(0)/m/n/
+10.53937 。|  系 统 调 用 \TU/lmtt/m/n/10.53937 format_retrieved_codes \TU/FandolSon
+g-Regular(0)/m/n/10.53937 将 参 考 代 码 片 段 编 号 格 式 化，|  再 调 用 \TU/lmtt/m/n/10.5393
+7 build_prompt
+ []
+
+
+(/Users/cladwellchen/texlive/2026basic/texmf-dist/tex/latex/listings/lstlang1.s
+ty
+File: lstlang1.sty 2025/11/14 1.11b listings language file
+)
 LaTeX Font Info:    Font shape `TU/TeXGyreTermesX(0)/m/n' will be
-(Font)              scaled to size 5.52061pt on input line 329.
+(Font)              scaled to size 5.52061pt on input line 333.
 
 Overfull \hbox (1.75656pt too wide) has occurred while \output is active
 [] 
@@ -1972,20 +1986,17 @@ Overfull \vbox (6.43547pt too high) has occurred while \output is active []
 
 [5]
 LaTeX Font Info:    Font shape `TU/TeXGyreTermesX(0)/m/n' will be
-(Font)              scaled to size 7.52812pt on input line 376.
-LaTeX Font Info:    Font shape `OT1/minntx/b/n' will be
-(Font)              scaled to size 10.53937pt on input line 376.
-LaTeX Font Info:    Font shape `OT1/minntx/b/n' will be
-(Font)              scaled to size 7.0pt on input line 376.
-LaTeX Font Info:    Font shape `OT1/minntx/b/n' will be
-(Font)              scaled to size 5.0pt on input line 376.
+(Font)              scaled to size 7.52812pt on input line 378.
 LaTeX Font Info:    Font shape `TU/TeXGyreTermesX(0)/m/n' will be
-(Font)              scaled to size 5.0pt on input line 376.
+(Font)              scaled to size 5.0pt on input line 378.
 
 Overfull \vbox (6.49872pt too high) has occurred while \output is active []
 
 
 [6]
+Underfull \vbox (badness 3838) has occurred while \output is active []
+
+
 Overfull \hbox (1.75656pt too wide) has occurred while \output is active
 [] 
  []
@@ -1995,23 +2006,18 @@ Overfull \vbox (6.43547pt too high) has occurred while \output is active []
 
 
 [7]
-LaTeX Font Info:    Font shape `OT1/minntx/b/n' will be
-(Font)              scaled to size 7.52812pt on input line 541.
-
 Overfull \vbox (6.49872pt too high) has occurred while \output is active []
 
 
 [8]
-Overfull \hbox (20.72766pt too wide) in paragraph at lines 545--546
-[]\TU/FandolSong-Regular(0)/m/n/10.53937 评 估 指 标 采 用 \TU/TeXGyreTermesX(0)/m/n/
-10.53937 Pass@k |\TU/FandolSong-Regular(0)/m/n/10.53937 （生 成 \TU/TeXGyreTermesX
-(0)/m/n/10.53937 k \TU/FandolSong-Regular(0)/m/n/10.53937 个 候 选 代 码 中 至 少 有 一 个
- 通 过 所 有 测 试 用 例 的 比 例）|  和 代 码 相 似 度  |（\TU/TeXGyreTermesX(0)/m/n/10.53937 Cod
-eBLEU
+Overfull \hbox (37.99535pt too wide) in paragraph at lines 553--554
+[]|\TU/FandolSong-Regular(0)/m/n/10.53937 （\TU/TeXGyreTermesX(0)/m/n/10.53937 2
+\TU/FandolSong-Regular(0)/m/n/10.53937 ）|  工 具 与 模 型 基 线 评 估：| \TU/TeXGyreTerme
+sX(0)/m/n/10.53937 DeepSeek-V4-Pro\TU/FandolSong-Regular(0)/m/n/10.53937 、| \TU
+/TeXGyreTermesX(0)/m/n/10.53937 Qwen3.7-Max\TU/FandolSong-Regular(0)/m/n/10.539
+37 、| \TU/TeXGyreTermesX(0)/m/n/10.53937 GLM-5.2 \TU/FandolSong-Regular(0)/m/n/
+10.53937 直 接 检 测 结 果 由 \TU/lmtt/m/n/10.53937 run_real_experiments.py
  []
-
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 Overfull \hbox (1.75656pt too wide) has occurred while \output is active
@@ -2023,12 +2029,19 @@ Overfull \vbox (6.43547pt too high) has occurred while \output is active []
 
 
 [9]
+LaTeX Font Info:    Font shape `TU/FandolFang-Regular(0)/m/n' will be
+(Font)              scaled to size 9.03374pt on input line 623.
+
 Overfull \vbox (6.49872pt too high) has occurred while \output is active []
 
 
 [10]
-LaTeX Font Info:    Font shape `TU/FandolFang-Regular(0)/m/n' will be
-(Font)              scaled to size 9.03374pt on input line 654.
+Overfull \hbox (13.28687pt too wide) in paragraph at lines 626--627
+[]\TU/FandolSong-Regular(0)/m/n/10.53937 在 \TU/TeXGyreTermesX(0)/m/n/10.53937 P
+rompt \TU/FandolSong-Regular(0)/m/n/10.53937 构 造 示 例 中，|  如 果 调 用 方 显 式 提 供 带 边
+ 界 检 查 的 参 考 代 码，|  系 统 会 将 该 参 考 片 段 放 入 \TU/lmtt/m/n/10.53937 [Reference
+ []
+
 
 Overfull \hbox (1.75656pt too wide) has occurred while \output is active
 [] 
@@ -2039,19 +2052,6 @@ Overfull \vbox (6.43547pt too high) has occurred while \output is active []
 
 
 [11]
-Overfull \vbox (6.49872pt too high) has occurred while \output is active []
-
-
-[12]
-Overfull \hbox (10.97789pt too wide) in paragraph at lines 744--745
-[]|\TU/FandolSong-Regular(0)/m/n/10.53937 （\TU/TeXGyreTermesX(0)/m/n/10.53937 5
-\TU/FandolSong-Regular(0)/m/n/10.53937 ）|  \TU/FandolSong-Regular(0)/b/n/10.539
-37 轻 量 化 部 署\TU/FandolSong-Regular(0)/m/n/10.53937 ：|  探 索 模 型 蒸 馏 和 量 化 技 术，| 
- 将 系 统 中 的 \TU/TeXGyreTermesX(0)/m/n/10.53937 LLM \TU/FandolSong-Regular(0)/m/n
-/10.53937 替 换 为 可 本 地 运 行 的 小 型 模 型  |（如 \TU/TeXGyreTermesX(0)/m/n/10.53937 Cod
-eLlama-
- []
-
 
 Package fontspec Info: 
 (fontspec)             Script 'CJK' not explicitly supported within font
@@ -2063,29 +2063,14 @@ Package fontspec Info:
 Package fontspec Info: 
 (fontspec)             FandolHei-Regular scale = 1.
 
-(paper.bbl
-Overfull \hbox (1.75656pt too wide) has occurred while \output is active
-[] 
- []
+ (./paper.bbl
+Underfull \vbox (badness 7379) has occurred while \output is active []
 
 
-Overfull \vbox (6.43547pt too high) has occurred while \output is active []
-
-
-[13])
 Overfull \vbox (6.49872pt too high) has occurred while \output is active []
 
 
-[14]
-LaTeX Font Info:    Font shape `TU/FandolHei-Regular(0)/m/n' will be
-(Font)              scaled to size 14.05249pt on input line 766.
-File: fig/yourphotofilename.jpg Graphic file (type bmp)
-<fig/yourphotofilename.jpg>
-File: fig/yourphotofilename.jpg Graphic file (type bmp)
-<fig/yourphotofilename.jpg>
-File: fig/yourphotofilename.jpg Graphic file (type bmp)
-<fig/yourphotofilename.jpg>
-
+[12])
 Overfull \hbox (1.75656pt too wide) has occurred while \output is active
 [] 
  []
@@ -2094,23 +2079,32 @@ Overfull \hbox (1.75656pt too wide) has occurred while \output is active
 Overfull \vbox (6.43547pt too high) has occurred while \output is active []
 
 
-[15] (paper.aux)
+[13]
+LaTeX Font Info:    Font shape `TU/FandolHei-Regular(0)/m/n' will be
+(Font)              scaled to size 14.05249pt on input line 737.
+File: fig/yourphotofilename.jpg Graphic file (type bmp)
+<fig/yourphotofilename.jpg>
+File: fig/yourphotofilename.jpg Graphic file (type bmp)
+<fig/yourphotofilename.jpg>
+File: fig/yourphotofilename.jpg Graphic file (type bmp)
+<fig/yourphotofilename.jpg>
+
+Overfull \vbox (6.49872pt too high) has occurred while \output is active []
+
+
+[14] (./paper.aux)
  ***********
 LaTeX2e <2025-11-01>
-L3 programming layer <2022/08/05>
+L3 programming layer <2026/07/01>
  ***********
-
-
-LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
-
  ) 
 Here is how much of TeX's memory you used:
- 17242 strings out of 402987
- 371059 string characters out of 5447075
- 1089049 words of memory out of 5000000
- 45627 multiletter control sequences out of 15000+600000
- 671582 words of font info for 197 fonts, out of 8000000 for 9000
- 1348 hyphenation exceptions out of 8191
- 97i,12n,120p,1455b,1289s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 17419 strings out of 469709
+ 385664 string characters out of 5466024
+ 1074175 words of memory out of 5000000
+ 45697 multiletter control sequences out of 15000+600000
+ 668686 words of font info for 191 fonts, out of 8000000 for 9000
+ 319 hyphenation exceptions out of 8191
+ 97i,10n,120p,1367b,1291s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on paper.pdf (15 pages).
+Output written on paper.pdf (14 pages).

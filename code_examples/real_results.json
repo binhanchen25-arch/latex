@@ -1,0 +1,38 @@
+{
+  "defect_pylint_real": {
+    "TP": 0,
+    "FP": 0,
+    "TN": 20,
+    "FN": 20,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+  },
+  "defect_deepseek_direct": {
+    "TP": 6,
+    "FP": 0,
+    "TN": 20,
+    "FN": 14,
+    "precision": 100.0,
+    "recall": 30.0,
+    "f1": 46.2
+  },
+  "defect_qwen_direct": {
+    "TP": 14,
+    "FP": 2,
+    "TN": 18,
+    "FN": 6,
+    "precision": 87.5,
+    "recall": 70.0,
+    "f1": 77.8
+  },
+  "defect_glm_direct": {
+    "TP": 7,
+    "FP": 0,
+    "TN": 20,
+    "FN": 13,
+    "precision": 100.0,
+    "recall": 35.0,
+    "f1": 51.9
+  }
+}

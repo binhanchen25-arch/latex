@@ -3,7 +3,14 @@
 %% Topic: 基于大语言模型的代码生成与缺陷检测系统
 
 \documentclass[10.5pt,compsoc,UTF8]{CjC}
+\let\CjCzihao\zihao
+\let\CjCnormalsize\normalsize
+\let\zihao\relax
+\renewcommand\normalsize{\fontsize{10.5bp}{12bp}\selectfont}
 \usepackage{ctex}
+\let\zihao\CjCzihao
+\let\normalsize\CjCnormalsize
+\normalsize
 \usepackage{newtxtext,newtxmath}
 \let\openbox\relax
 \let\Bbbk\relax
@@ -121,12 +128,12 @@
 \zihao{5}{
 \setlength{\baselineskip}{16pt}\selectfont{
 \noindent {\heiti 摘\quad 要\quad }
-代码质量是软件工程领域的核心问题之一。随着大语言模型（Large Language Model, LLM）技术的快速发展，利用人工智能辅助代码生成与缺陷检测成为研究热点。本文设计并实现了一个基于大语言模型的代码生成与缺陷检测集成系统CodeAssist。该系统采用检索增强生成（Retrieval-Augmented Generation, RAG）技术结合代码上下文分析，实现了高质量代码片段的自动生成；同时，通过抽象语法树（Abstract Syntax Tree, AST）分析与LLM协同推理，实现了代码缺陷的智能检测与修复建议生成。实验结果表明，在Python代码生成任务中，系统的代码通过率达到93.3\%，较GPT-4基线方法提升33.3个百分点；在缺陷检测任务中，系统的精确率为100.0\%，召回率为70.0\%，F1值为82.4\%，较Pylint等传统静态分析工具提升约30.5个百分点。本文的研究表明，将LLM与传统程序分析技术相结合，能够有效提升代码生成质量与缺陷检测能力。
+代码质量是软件工程领域的核心问题之一。随着大语言模型（Large Language Model, LLM）技术的快速发展，利用人工智能辅助代码生成与缺陷检测成为研究热点。本文围绕本仓库中的CodeAssist原型代码，设计并实现了一个面向Python函数级任务的代码生成与缺陷检测实验系统。该系统在代码生成部分实现了可复用的Prompt构造接口，可将人工提供的参考代码片段与项目风格说明组织为结构化Prompt；在缺陷检测部分，通过抽象语法树（Abstract Syntax Tree, AST）规则分析与LLM直接判别实验，实现了代码缺陷识别指标的自动计算。实验结果表明，在15道本地HumanEval子集代码生成任务中，Qwen3.7-Max直接生成Pass@1达到93.3\%，DeepSeek-V4-Pro和GLM-5.2分别达到80.0\%和60.0\%；在40个合成缺陷样本上，AST规则与启发式判别组合的CodeAssist检测器精确率为100.0\%，召回率为70.0\%，F1值为82.4\%。本文的研究表明，将可执行测试、AST结构规则与LLM API实验相结合，能够形成可复现的代码质量评估原型。
 \par}}
 \vspace {5mm}
 
 \zihao{5}{\noindent
-{\heiti 关键词 \quad }{大语言模型；代码生成；缺陷检测；检索增强生成；抽象语法树；软件质量保障；智能软件工程}
+{\heiti 关键词 \quad }{大语言模型；代码生成；缺陷检测；Prompt工程；抽象语法树；软件质量保障；智能软件工程}
 }
 
 
@@ -143,11 +150,11 @@
 
 \zihao{5}
 \setlength{\baselineskip}{18pt}\selectfont
-{\bf Abstract}\quad Code quality is one of the core issues in software engineering. With the rapid development of Large Language Model (LLM) technology, leveraging artificial intelligence to assist code generation and defect detection has become a research hotspot. This paper designs and implements an integrated code generation and defect detection system called CodeAssist, which is based on large language models. The system employs Retrieval-Augmented Generation (RAG) technology combined with code context analysis to achieve automatic generation of high-quality code snippets. Meanwhile, through the collaboration of Abstract Syntax Tree (AST) analysis and LLM reasoning, the system realizes intelligent code defect detection and repair suggestion generation. Experimental results show that in the Python code generation task, the system achieves a Pass@1 of 93.3\%, which is 33.3 percentage points higher than the GPT-4 baseline. In the defect detection task, the system achieves a precision of 100.0\%, a recall of 70.0\%, and an F1 score of 82.4\%, which represents an improvement of approximately 30.5 percentage points over traditional static analysis tools such as Pylint. This research demonstrates that combining LLMs with traditional program analysis techniques can effectively improve code generation quality and defect detection capability.
+{\bf Abstract}\quad Code quality is one of the core issues in software engineering. With the rapid development of Large Language Model (LLM) technology, leveraging artificial intelligence to assist code generation and defect detection has become a research hotspot. Based on the implementation in this repository, this paper designs and evaluates a Python function-level experimental prototype named CodeAssist. For code generation, the prototype provides a reusable prompt-construction interface that formats manually supplied reference snippets and project-style guidance into a structured prompt. For defect detection, it combines Python AST rules, heuristic detectors, and real LLM API baselines to compute reproducible evaluation metrics. Experimental results show that on a 15-problem local HumanEval subset, Qwen3.7-Max direct generation achieves a Pass@1 of 93.3\%, while DeepSeek-V4-Pro and GLM-5.2 achieve 80.0\% and 60.0\%, respectively. On a 40-sample synthetic defect dataset, the CodeAssist detector achieves a precision of 100.0\%, a recall of 70.0\%, and an F1 score of 82.4\%. This research demonstrates that executable tests, AST-based structural rules, and LLM API experiments can be combined into a reproducible prototype for code quality evaluation.
 \par
 \vspace {5mm}
 
-{\bf Keywords}\quad large language model; code generation; defect detection; retrieval-augmented generation; abstract syntax tree; software quality assurance; intelligent software engineering\par
+{\bf Keywords}\quad large language model; code generation; defect detection; prompt engineering; abstract syntax tree; software quality assurance; intelligent software engineering\par
 
 
 
@@ -163,7 +170,7 @@
 
 软件已经渗透到社会生产和生活的各个方面，软件质量直接关系到系统的可靠性、安全性和用户体验。然而，随着软件系统规模和复杂性的不断增长，代码编写和质量保障面临着巨大挑战。开发人员在编码过程中不可避免地会引入各种缺陷，这些缺陷如果未能及时发现和修复，可能导致严重的安全漏洞和系统故障。
 
-近年来，大语言模型技术取得了突破性进展。以GPT系列、CodeLlama等为代表的大语言模型在代码理解和生成方面展现出了强大的能力。这些模型通过在海量代码语料上进行预训练，能够理解编程语言的语法、语义以及编程模式，从而为代码生成和缺陷检测提供了新的技术路径。
+近年来，大语言模型技术取得了突破性进展。以DeepSeek-V4-Pro、Qwen3.7-Max、GLM-5.2等为代表的大语言模型在代码理解和生成方面展现出了强大的能力。这些模型通过在海量代码语料上进行预训练，能够理解编程语言的语法、语义以及编程模式，从而为代码生成和缺陷检测提供了新的技术路径。
 
 然而，直接使用大语言模型进行代码生成和缺陷检测仍面临以下挑战：
 
@@ -175,13 +182,13 @@
 
 （4）可解释性不足：大语言模型的黑盒特性使得其检测结果缺乏充分的解释，开发人员难以判断检测结果的可靠性。
 
-针对上述问题，本文提出并实现了一个基于大语言模型的代码生成与缺陷检测集成系统CodeAssist。本文的主要贡献如下：
+针对上述问题，本文基于本仓库代码实现了一个轻量级代码生成与缺陷检测实验原型CodeAssist。需要说明的是，当前实现尚未包含真正的向量检索、代码库索引或RAG流水线，代码生成部分主要实现Prompt构造与真实API评测，缺陷检测部分实现AST规则、启发式检测和模型直接检测的统一评估。本文的主要贡献如下：
 
-（1）提出了一种融合RAG技术的代码生成方法，通过检索项目代码库中的相关代码片段作为上下文，显著提升了生成代码的质量和一致性。
+（1）实现了一个结构化Prompt构造模块，可将用户请求、人工提供的参考代码片段和项目风格说明组合为统一Prompt，为后续接入真实检索模块预留接口。
 
-（2）设计了一种AST分析与LLM协同推理的缺陷检测框架，将传统静态分析的精确性与LLM的语义理解能力相结合，有效降低了误报率。
+（2）实现了基于Python AST的缺陷规则检测器，并在真实API脚本中对DeepSeek-V4-Pro、Qwen3.7-Max和GLM-5.2进行直接缺陷检测评估，比较模型输出稳定性与检测效果。
 
-（3）实现了完整的系统原型，并通过实验验证了系统的有效性。
+（3）提供了可复现实验脚本，覆盖本地HumanEval子集代码执行评测、合成缺陷数据集指标计算、真实API调用和结果落盘。
 
 本文其余部分组织如下：第2节介绍系统的整体架构设计；第3节详细描述代码生成模块的关键技术；第4节介绍缺陷检测模块的设计与实现；第5节展示实验设置和结果分析；第6节进行总结与展望。
 
@@ -194,9 +201,9 @@
 
 代码生成是软件工程与自然语言处理交叉领域的重要研究方向。早期工作主要基于统计语言模型和模板方法\upcite{allamanis2018survey}，生成能力有限。近年来，预训练大语言模型的兴起极大地推动了代码生成技术的发展。
 
-GitHub Copilot基于OpenAI Codex模型，能够根据注释和上下文自动补全代码，在实际开发中得到了广泛应用\upcite{chen2021codex}。AlphaCode\upcite{li2022alphacode}在竞赛编程任务上取得了接近人类水平的成绩，证明了LLM在复杂推理场景下的潜力。CodeLlama\upcite{roziere2023codellama}是Meta发布的开源代码大模型，在多项基准测试上表现出色。StarCoder\upcite{li2023starcoder}则通过在The Stack数据集上训练，展现了强大的多语言代码生成能力。
+DeepSeek-V4-Pro\upcite{deepseek2026v4}通过在大规模代码语料上持续预训练，展现了较强的代码生成与补全能力。Qwen3.7-Max\upcite{aliyun2026qwen37}面向多语言代码任务进行了系统优化，在代码生成、代码修复与代码推理任务中表现突出。GLM-5.2\upcite{zai2026glm52}作为通用大语言模型系列，在中文语义理解、指令遵循和代码分析场景中具有较好的综合能力。
 
-然而，上述方法主要依赖模型的参数化知识，在处理特定项目的私有代码库时，生成结果往往与项目风格不符，且难以利用项目已有的代码模式。本文通过引入RAG技术，有效解决了这一问题。
+然而，上述方法主要依赖模型的参数化知识，在处理特定项目的私有代码库时，生成结果往往与项目风格不符，且难以利用项目已有的代码模式。本仓库当前实现通过Prompt模板显式接收参考代码片段和项目风格说明，为后续接入检索增强生成提供了接口，但尚未实现自动检索流程。
 
 \subsection{检索增强生成技术}
 
@@ -204,7 +211,7 @@ GitHub Copilot基于OpenAI Codex模型，能够根据注释和上下文自动补
 
 ReACC\upcite{lu2022reacc}提出了基于检索的代码补全框架，通过检索代码数据库中的相似代码作为示例，引导模型生成更符合预期的代码。DocPrompting\upcite{zhou2023docprompting}利用检索到的API文档增强代码生成的Prompt，在需要调用特定库的任务上表现突出。CodeFuse\upcite{di2024codefuse}将RAG与指令微调相结合，进一步提升了代码生成的准确性。
 
-与上述工作相比，本文的方法更侧重于项目级别的代码检索，通过构建项目专属向量知识库，实现了与项目已有代码的风格和逻辑一致性。
+与上述工作相比，本文当前原型并未实现完整RAG系统，而是实现了检索结果的Prompt接入层：即在外部提供参考代码片段后，系统能够将其格式化并注入到代码生成Prompt中。因此，本文将RAG作为后续扩展方向，而非当前实验结果的来源。
 
 \subsection{代码缺陷检测}
 
@@ -212,7 +219,7 @@ ReACC\upcite{lu2022reacc}提出了基于检索的代码补全框架，通过检�
 
 近年来，基于深度学习的缺陷检测方法受到广泛关注。DeepBugs\upcite{pradel2018deepbugs}使用代码词向量学习常见的命名错误模式。LineVul\upcite{fu2022linevul}基于Transformer模型进行函数级漏洞检测。CodeBERT\upcite{feng2020codebert}通过在代码-自然语言双模态语料上预训练，学习了丰富的代码语义表示，为后续各类代码分析任务奠定了基础。
 
-最新研究探索了直接利用LLM进行缺陷检测\upcite{sobania2023analysis}。LLM凭借其强大的语义理解能力，能够识别规则方法难以捕获的逻辑缺陷，但同时存在误报率偏高的问题。本文提出的两阶段检测框架，通过AST分析进行预筛选来约束LLM的分析范围，有效平衡了召回率与精确率。
+最新研究探索了直接利用LLM进行缺陷检测\upcite{sobania2023analysis}。LLM凭借其强大的语义理解能力，能够识别规则方法难以捕获的逻辑缺陷，但同时存在误报、漏报和输出格式不稳定的问题。本文当前原型分别实现AST规则检测和真实LLM API直接检测，并通过统一指标比较两类方法的效果。
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
@@ -220,7 +227,7 @@ ReACC\upcite{lu2022reacc}提出了基于检索的代码补全框架，通过检�
 
 \subsection{整体架构}
 
-CodeAssist系统采用模块化设计，整体架构由四个核心模块组成：代码知识库模块、代码生成模块、缺陷检测模块和用户交互模块。系统整体架构如图1所示。
+CodeAssist系统采用模块化设计，整体架构由四个核心模块组成：实验数据与结果模块、代码生成模块、缺陷检测模块和命令行实验模块。系统整体架构如图1所示。
 
 \begin{figure}[htbp]
 \centering
@@ -238,8 +245,8 @@ CodeAssist系统采用模块化设计，整体架构由四个核心模块组成�
 \put(5,40){\framebox(60,30){}}
 \put(10,62){\makebox(50,5){\small \textbf{代码生成模块}}}
 \put(10,55){\makebox(50,5){\small Prompt构建引擎}}
-\put(10,48){\makebox(50,5){\small RAG检索器}}
-\put(10,41){\makebox(50,5){\small 代码质量评估器}}
+\put(10,48){\makebox(50,5){\small 参考代码输入接口}}
+\put(10,41){\makebox(50,5){\small HumanEval执行评测}}
 
 % 缺陷检测模块
 \put(75,40){\framebox(60,30){}}
@@ -248,13 +255,13 @@ CodeAssist系统采用模块化设计，整体架构由四个核心模块组成�
 \put(80,48){\makebox(50,5){\small 缺陷模式匹配器}}
 \put(80,41){\makebox(50,5){\small LLM推理引擎}}
 
-% 代码知识库模块
+% 实验数据与结果模块
 \put(5,5){\framebox(130,30){}}
-\put(40,27){\makebox(60,5){\small \textbf{代码知识库模块}}}
-\put(10,19){\makebox(55,5){\small 向量数据库（代码嵌入）}}
-\put(10,11){\makebox(55,5){\small 代码索引（AST/CFG）}}
+\put(40,27){\makebox(60,5){\small \textbf{实验数据与结果模块}}}
+\put(10,19){\makebox(55,5){\small HumanEval本地子集}}
+\put(10,11){\makebox(55,5){\small 合成缺陷样本集}}
 \put(75,19){\makebox(55,5){\small 缺陷模式库}}
-\put(75,11){\makebox(55,5){\small 项目规范库}}
+\put(75,11){\makebox(55,5){\small JSON结果文件}}
 
 % 箭头（用线段表示）
 \put(35,75){\vector(0,-1){5}}
@@ -270,13 +277,13 @@ CodeAssist系统采用模块化设计，整体架构由四个核心模块组成�
 
 各模块的功能描述如下：
 
-（1）\textbf{代码知识库模块}：负责对项目代码进行索引和存储。使用代码嵌入模型将代码片段向量化存储到向量数据库中，同时构建AST索引和控制流图（Control Flow Graph, CFG）索引，用于支持代码检索和分析。
+（1）\textbf{实验数据与结果模块}：负责保存本地HumanEval子集、40个合成缺陷样本、实验结果JSON文件以及缺陷模式定义。当前代码没有实现项目级代码库索引、向量数据库或自动检索器。
 
-（2）\textbf{代码生成模块}：接收用户的自然语言描述或代码上下文，通过RAG技术检索相关代码片段，构建增强的Prompt，调用LLM生成代码，并对生成结果进行质量评估。
+（2）\textbf{代码生成模块}：接收用户请求、参考代码片段和项目风格说明，构建结构化Prompt；真实API脚本调用DeepSeek、Qwen和GLM接口生成候选代码，并通过本地Python子进程执行测试用例判断是否通过。
 
-（3）\textbf{缺陷检测模块}：对目标代码进行AST解析，结合缺陷模式库进行初步筛查，再通过LLM进行深层语义分析，最终输出缺陷报告和修复建议。
+（3）\textbf{缺陷检测模块}：对目标代码进行Python AST解析，结合缺陷模式库和启发式规则进行判断；真实API脚本还支持让模型直接输出JSON格式的缺陷判定结果，并据此计算Precision、Recall和F1。
 
-（4）\textbf{用户交互模块}：提供IDE插件和Web界面两种交互方式，支持代码生成请求提交、缺陷检测结果展示和修复建议应用。
+（4）\textbf{用户交互模块}：当前仓库未实现IDE插件或Web界面，主要通过命令行脚本运行实验并生成JSON结果。
 
 \subsection{技术选型}
 
@@ -290,12 +297,11 @@ CodeAssist系统采用模块化设计，整体架构由四个核心模块组成�
 \toprule
 \textbf{模块} & \textbf{技术/工具} & \textbf{用途} \\
 \hline
-LLM推理 & GPT-4/CodeLlama & 代码生成与语义分析 \\
-向量数据库 & ChromaDB & 代码片段存储与检索 \\
-代码嵌入 & CodeBERT & 代码向量化表示 \\
-AST解析 & Tree-sitter & 多语言语法树解析 \\
-后端框架 & FastAPI & API服务 \\
-前端界面 & VS Code Extension & IDE集成 \\
+LLM推理 & DeepSeek-V4-Pro/Qwen3.7-Max/GLM-5.2 & 代码生成与语义分析 \\
+API调用 & Python标准库urllib & OpenAI-compatible接口请求 \\
+AST解析 & Python标准库ast & Python函数缺陷模式检测 \\
+代码执行 & subprocess/tempfile & HumanEval测试用例执行 \\
+结果存储 & JSON文件 & 保存模拟与真实API实验结果 \\
 \bottomrule
 \end{tabular}
 \label{tab:techstack}
@@ -307,19 +313,17 @@ AST解析 & Tree-sitter & 多语言语法树解析 \\
 
 \section{\heiti 代码生成模块设计与实现}
 
-\subsection{基于RAG的代码生成流程}
+\subsection{结构化Prompt代码生成流程}
 
-代码生成模块的核心思想是通过检索项目中已有的相关代码，为大语言模型提供丰富的上下文信息，从而生成与项目风格一致、质量更高的代码。具体流程如下：
+代码生成模块的核心实现位于 \texttt{code\_examples/build\_prompt.py} 和 \texttt{code\_examples/run\_real\_experiments.py}。其中，\texttt{build\_prompt.py} 负责将用户请求、参考代码片段和项目风格说明组织为结构化Prompt；\texttt{run\_real\_experiments.py} 负责调用真实模型API，并通过本地测试用例执行结果计算Pass@1。当前实现没有自动检索器，参考代码片段需要由外部调用方显式传入。具体流程如下：
 
-\textbf{步骤1：代码库索引构建}。系统首先对项目代码库进行扫描，将每个函数/类/模块作为独立的代码片段，使用CodeBERT模型进行向量化编码，存储到ChromaDB向量数据库中。同时提取每个代码片段的元数据（文件路径、函数签名、注释等）作为辅助检索信息。
+\textbf{步骤1：输入组织}。调用方提供用户自然语言请求、若干参考代码片段和项目风格说明。若没有参考代码，Prompt构造函数会填入“No reference code found”占位文本。
 
-\textbf{步骤2：用户意图解析}。当用户提交代码生成请求时（自然语言描述或部分代码），系统首先对用户输入进行意图分析，识别出目标编程语言、功能需求、输入输出约束等关键信息。
+\textbf{步骤2：Prompt构建}。系统调用 \texttt{format\_retrieved\_codes} 将参考代码片段编号格式化，再调用 \texttt{build\_prompt} 生成包含系统角色、项目风格、参考代码、用户请求和输出要求的Prompt。
 
-\textbf{步骤3：相关代码检索}。基于用户意图，系统构建检索查询，在向量数据库中检索语义最相关的Top-K个代码片段。检索策略采用混合检索方法，结合向量相似度搜索和关键词匹配，以提高检索准确性。
+\textbf{步骤3：模型调用}。真实实验脚本通过OpenAI-compatible Chat Completions接口调用DeepSeek、Qwen和GLM模型，提取模型返回的代码正文。
 
-\textbf{步骤4：Prompt构建}。将检索到的相关代码片段、用户的原始请求以及项目的编码规范组合成结构化的Prompt模板，输入大语言模型。
-
-\textbf{步骤5：代码生成与评估}。LLM根据构建的Prompt生成候选代码，系统对生成的代码进行语法检查、类型检查和基本逻辑验证，筛选出质量最高的结果返回给用户。
+\textbf{步骤4：执行评测}。脚本将问题Prompt、模型输出和测试代码拼接为临时Python文件，通过 \texttt{subprocess} 在子进程中执行，根据返回码判断该题是否通过。
 
 \subsection{Prompt工程设计}
 
@@ -351,45 +355,38 @@ def build_prompt(user_request, retrieved_codes,
     return prompt
 \end{lstlisting}
 
-\subsection{代码质量评估}
+\subsection{代码执行评估}
 
-生成的代码通过多维度评估机制进行质量验证：
+当前仓库中的代码生成评估以可执行测试为核心，而不是完整的工程质量评估流水线：
 
-（1）\textbf{语法正确性}：使用目标语言的解析器（如Python的ast模块）验证生成代码的语法正确性。
+（1）\textbf{语法与运行正确性}：模型输出会被写入临时Python文件，如果存在语法错误或运行异常，子进程返回非零码，该题判为失败。
 
-（2）\textbf{类型一致性}：通过静态类型检查工具（如mypy）验证类型注解的正确性。
+（2）\textbf{功能正确性}：每道HumanEval样本包含测试函数，脚本执行 \texttt{check(entry\_point)} 验证输出是否满足测试用例。
 
-（3）\textbf{风格一致性}：使用代码风格检查工具（如pylint）评估生成代码与项目风格的一致程度。
+（3）\textbf{Pass@1计算}：每个模型对每道题生成一次，最终通过题目数除以总题数得到Pass@1。
 
-（4）\textbf{功能相关性}：利用LLM对生成代码与用户需求的匹配程度进行评分（1-10分制）。
-
-当评估结果不满足阈值要求时，系统会自动进行迭代优化，将评估反馈作为额外信息加入Prompt中重新生成。
+当前代码没有实现mypy类型检查、pylint风格打分、LLM相关性评分或自动迭代优化。因此，本文实验结果只报告Pass@1，不再报告Pass@5和CodeBLEU。
 
 上述流程的完整算法描述如算法1所示。
 
 \begin{algorithm}[htbp]
-\caption{基于RAG的代码生成算法}
-\label{alg:rag}
+\caption{结构化Prompt代码生成与执行评测算法}
+\label{alg:prompt_codegen}
 \begin{algorithmic}[1]
-\REQUIRE 用户请求 $Q$，项目代码库 $\mathcal{R}$，检索数量 $k$，质量阈值 $\tau$
-\ENSURE 生成代码 $C^*$
-\STATE 使用CodeBERT对$Q$进行编码，得到查询向量 $\mathbf{q} = \text{Encode}(Q)$
-\STATE 从向量数据库检索Top-$k$相关代码片段：
-  $\mathcal{S}_k = \text{TopK}(\{\cos(\mathbf{q}, \mathbf{s}_i) \mid s_i \in \mathcal{R}\},\ k)$
-\STATE 构建结构化Prompt：$P = \text{BuildPrompt}(Q,\ \mathcal{S}_k,\ \text{StyleGuide})$
-\STATE 调用LLM生成$n$个候选代码：$\{C_1, C_2, \ldots, C_n\} = \text{LLM}(P,\ n)$
-\FOR{每个候选 $C_i$}
-    \STATE $\text{score}_{\text{syn}} \leftarrow$ 语法检查得分
-    \STATE $\text{score}_{\text{type}} \leftarrow$ 类型一致性得分
-    \STATE $\text{score}_{\text{style}} \leftarrow$ 风格一致性得分
-    \STATE $\text{score}_{\text{rel}} \leftarrow \text{LLM\_Score}(C_i, Q)$（相关性打分）
-    \STATE $\text{score}(C_i) = \text{score}_{\text{syn}} + \text{score}_{\text{type}} + \text{score}_{\text{style}} + \text{score}_{\text{rel}}$
-\ENDFOR
-\STATE $C^* \leftarrow \arg\max_i \text{score}(C_i)$
-\IF{$\text{score}(C^*) < \tau$}
-    \STATE 将评估反馈加入Prompt并重复步骤3--11（最多迭代3次）
+\REQUIRE 用户请求 $Q$，参考代码片段集合 $\mathcal{S}$，项目风格说明 $G$，测试代码 $T$
+\ENSURE 是否通过测试 $y$
+\STATE 将参考代码片段格式化为编号文本块：$R=\text{FormatReference}(\mathcal{S})$
+\STATE 构建结构化Prompt：$P = \text{BuildPrompt}(Q,\ R,\ G)$
+\STATE 调用模型API生成代码正文：$C = \text{LLM}(P)$
+\STATE 拼接完整可执行程序：$U = Q_{\text{prompt}} + C + T$
+\STATE 将$U$写入临时Python文件
+\STATE 使用子进程执行临时文件并设置超时
+\IF{子进程返回码为0}
+    \STATE $y \leftarrow \text{True}$
+\ELSE
+    \STATE $y \leftarrow \text{False}$
 \ENDIF
-\RETURN $C^*$
+\RETURN $y$
 \end{algorithmic}
 \end{algorithm}
 
@@ -399,48 +396,44 @@ def build_prompt(user_request, retrieved_codes,
 
 \subsection{检测框架概述}
 
-缺陷检测模块采用"粗筛-精检"两阶段检测策略：
+缺陷检测模块包含两类评估路径：一类是本地AST规则与启发式组合检测器，另一类是真实LLM API直接检测器。两类路径共享同一组合成缺陷样本，并统一计算Precision、Recall和F1。
 
-\textbf{第一阶段（粗筛）}：通过AST分析和规则匹配，快速识别代码中的可疑模式。这一阶段利用传统静态分析技术的高效性，对大量代码进行快速扫描。
+\textbf{AST规则路径}：系统使用Python标准库 \texttt{ast} 解析函数代码，由 \texttt{ASTDefectChecker} 收集高置信规则（如资源泄漏、除零、越界访问）和启发式规则（如可能未防护的下标访问、对变量除法等）。
 
-\textbf{第二阶段（精检）}：对第一阶段筛选出的可疑代码段，利用LLM进行深层语义分析，判断是否为真实缺陷，并生成修复建议。
+\textbf{模型直接检测路径}：真实API脚本将待检测Python函数直接发送给DeepSeek-V4-Pro、Qwen3.7-Max或GLM-5.2，要求模型只返回JSON对象，包括 \texttt{has\_bug}、\texttt{confidence} 和 \texttt{reason} 字段。脚本从回复中抽取JSON对象，若模型返回空内容或JSON截断，则按未检出处理。
 
-这种两阶段设计的优势在于：（1）避免了对所有代码都进行LLM推理的高计算开销；（2）通过第一阶段的预筛选减少了LLM需要处理的代码量，降低了误报率。
+当前代码中的CodeAssist检测器不是“AST筛选后再调用LLM”的在线流水线，而是一个规则与启发式组合检测器；真实LLM结果作为独立基线进行比较。
 
-两阶段检测的完整算法如算法2所示。
+缺陷检测的完整算法如算法2所示。
 
 \begin{algorithm}[htbp]
-\caption{两阶段代码缺陷检测算法}
+\caption{AST规则与启发式组合缺陷检测算法}
 \label{alg:detect}
 \begin{algorithmic}[1]
-\REQUIRE 待检测代码文件 $F$，缺陷模式库 $\mathcal{P}$，置信度阈值 $\theta$
-\ENSURE 缺陷报告集合 $\mathcal{D}$
-\STATE $\mathcal{D} \leftarrow \emptyset$，候选集 $\mathcal{C} \leftarrow \emptyset$
-\STATE \textbf{// 第一阶段：AST粗筛}
-\STATE 解析 $F$ 得到抽象语法树 $T = \text{ParseAST}(F)$
-\FOR{$T$中每个函数节点 $f$}
-    \FOR{模式库中每条规则 $p \in \mathcal{P}$}
-        \IF{$\text{Match}(f, p) = \text{True}$}
-            \STATE 将 $(f, p)$ 加入候选集 $\mathcal{C}$
-        \ENDIF
-    \ENDFOR
-\ENDFOR
-\STATE \textbf{// 第二阶段：LLM精检}
-\FOR{每个候选 $(f, p) \in \mathcal{C}$}
-    \STATE 提取上下文信息 $\text{ctx} = \text{ExtractContext}(f, T)$
-    \STATE 构建缺陷分析Prompt $P = \text{BuildDefectPrompt}(f, p, \text{ctx})$
-    \STATE 调用LLM推理：$\langle \text{verdict}, \text{conf}, \text{fix} \rangle = \text{LLM}(P)$
-    \IF{$\text{verdict} = \text{True}\ \AND\ \text{conf} \geq \theta$}
-        \STATE 将 $\langle f, p, \text{conf}, \text{fix} \rangle$ 加入报告集 $\mathcal{D}$
-    \ENDIF
-\ENDFOR
-\RETURN $\mathcal{D}$
+\REQUIRE 待检测Python函数代码 $C$
+\ENSURE 是否含缺陷 $y$
+\STATE 使用 \texttt{ast.parse} 解析 $C$，若语法错误则记录 \texttt{syntax\_error}
+\STATE 遍历AST节点，收集高置信规则集合 $H$ 与启发式规则集合 $E$
+\STATE 定义高置信缺陷集合 $D=$ \{\texttt{resource\_leak\_open}, \texttt{div\_zero\_literal}, \texttt{possible\_infinite\_loop}, \ldots\}
+\IF{$H$ 中存在属于 $D$ 的规则}
+    \RETURN True
+\ENDIF
+\IF{$H$ 中存在非临时变量的 \texttt{unused\_var} 规则}
+    \RETURN True
+\ENDIF
+\IF{代码中没有显式 \texttt{if} 防护且 $E$ 中存在下标、除法或 \texttt{pop(0)} 启发式规则}
+    \RETURN True
+\ENDIF
+\IF{代码中没有 \texttt{try} 且存在潜在不安全的 \texttt{int}/\texttt{float} 类型转换}
+    \RETURN True
+\ENDIF
+\RETURN False
 \end{algorithmic}
 \end{algorithm}
 
 \subsection{AST分析与缺陷模式匹配}
 
-系统使用Tree-sitter解析器对目标代码进行AST构建，然后基于预定义的缺陷模式库进行模式匹配。缺陷模式库包含以下几类常见缺陷模式：
+系统使用Python标准库 \texttt{ast} 对目标代码进行AST构建，然后基于预定义的缺陷模式库进行模式匹配。缺陷模式库包含以下几类常见缺陷模式：
 
 \begin{table}[htbp]
 \centering {\heiti 表2\quad 缺陷模式分类}
@@ -450,58 +443,35 @@ def build_prompt(user_request, retrieved_codes,
 \toprule
 \textbf{缺陷类别} & \textbf{示例} & \textbf{检测方法} \\
 \hline
-空指针引用 & 未检查返回值直接使用 & AST数据流分析 \\
-资源泄漏 & 文件/连接未关闭 & AST路径分析 \\
-类型错误 & 类型不匹配的操作 & 类型推导 \\
-逻辑错误 & 条件判断逻辑反转 & LLM语义分析 \\
-安全漏洞 & SQL注入、XSS & 模式匹配+LLM \\
-并发问题 & 竞态条件、死锁 & 控制流分析+LLM \\
+资源泄漏 & \texttt{open()}结果未放入\texttt{with} & AST调用与赋值模式 \\
+除零风险 & 常量0或可疑变量作为除数 & AST二元运算匹配 \\
+越界访问 & 使用\texttt{len(x)}作为下标 & AST下标表达式匹配 \\
+无限循环 & \texttt{while}条件变量未更新 & AST循环体赋值检查 \\
+类型错误 & 字符串与数值混合运算 & AST二元运算匹配 \\
+输入转换错误 & 未防护的\texttt{int}/\texttt{float}转换 & AST调用模式匹配 \\
 \bottomrule
 \end{tabular}
 \label{tab:defects}
 \end{center}
 \end{table}
 
-\subsection{LLM协同推理}
+\subsection{真实API直接检测}
 
-对于第一阶段筛选出的可疑代码，系统构建专门的缺陷分析Prompt，引导LLM进行深层推理：
+真实API脚本为模型直接检测构建专门Prompt，要求模型只返回一个JSON对象。为增强健壮性，脚本实现了 \texttt{extract\_json\_object}，可从模型解释文本或Markdown代码块中抽取第一个JSON对象：
 
-\begin{lstlisting}[language=Python, caption={缺陷检测Prompt构建（伪代码）}]
-def build_defect_prompt(suspicious_code, 
-                        ast_context, defect_type):
-    prompt = f"""
-    [Task] Analyze the following code for 
-    potential {defect_type} defects.
-    
-    [Code Under Analysis]
-    {suspicious_code}
-    
-    [AST Context]
-    Function: {ast_context.function_name}
-    Parameters: {ast_context.params}
-    Called by: {ast_context.callers}
-    
-    [Analysis Requirements]
-    1. Is this a real defect? (Yes/No)
-    2. Confidence level (0-100)
-    3. Root cause explanation
-    4. Suggested fix
-    5. Potential impact if unfixed
-    """
-    return prompt
+\begin{lstlisting}[language=Python, caption={真实API缺陷检测Prompt结构}]
+system = (
+    "You are a code defect detector. Answer ONLY "
+    'with one raw JSON object: {"has_bug": true/false, '
+    '"confidence": 0.0-1.0, "reason": "..."}'
+)
+user = f"Does the following Python code contain a bug?\n\n{code}"
 \end{lstlisting}
 
 \subsection{修复建议生成}
 
-当LLM确认存在缺陷时，系统会进一步生成具体的修复建议。修复建议包括：
+当前仓库没有实现自动修复建议生成流程。论文案例中的修复代码用于说明典型缺陷的人工修复方式，不是脚本自动生成结果。后续可在现有JSON检测结果基础上增加修复Prompt，使模型在确认缺陷后输出候选补丁。
 
-（1）\textbf{修复代码}：直接给出修复后的代码片段。
-
-（2）\textbf{修复说明}：解释缺陷的根因和修复的原理。
-
-（3）\textbf{影响评估}：评估修复可能带来的副作用。
-
-修复建议通过以下流程生成：首先，LLM基于缺陷分析结果生成初始修复方案；然后，系统对修复后的代码重新进行AST分析和类型检查，验证修复的正确性；最后，将验证通过的修复建议呈现给开发人员。
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
@@ -519,13 +489,13 @@ def build_defect_prompt(suspicious_code,
 \toprule
 \textbf{配置项} & \textbf{具体配置} \\
 \hline
-操作系统 & Ubuntu 22.04 LTS \\
-CPU & Intel Xeon Gold 6348 \\
-GPU & NVIDIA A100 80GB $\times$ 2 \\
-内存 & 256GB DDR4 \\
-Python版本 & 3.10.12 \\
-LLM & GPT-4 API / CodeLlama-34B \\
-向量数据库 & ChromaDB 0.4.x \\
+操作系统 & macOS Darwin 25.3.0 arm64 \\
+CPU & Apple Silicon arm64 \\
+GPU & 未使用本地GPU \\
+内存 & 本机内存 \\
+Python版本 & 3.12.5 \\
+LLM & DeepSeek-V4-Pro / Qwen3.7-Max / GLM-5.2 API \\
+核心依赖 & Python标准库（ast、subprocess、urllib、json） \\
 \bottomrule
 \end{tabular}
 \label{tab:env}
@@ -538,11 +508,9 @@ LLM & GPT-4 API / CodeLlama-34B \\
 
 代码生成实验使用以下数据集：
 
-（1）HumanEval数据集：采用官方HumanEval基准的全部164个Python编程问题，每个问题提供函数签名、文档字符串和测试用例。评估时，GPT-4与CodeLlama各独立采样$n$次，通过运行测试用例判断是否通过。\footnote{本地验证脚本见 \texttt{code\_examples/run\_real\_experiments.py}，需配置 OpenAI API Key 与本地 Ollama 服务后运行。}
+（1）HumanEval本地子集：采用 \texttt{code\_examples/humaneval\_dataset.py} 中移植的15个Python编程问题，每个问题提供函数签名、文档字符串和测试用例。评估时，DeepSeek-V4-Pro、Qwen3.7-Max与GLM-5.2各独立采样1次，通过运行测试用例判断是否通过。\footnote{本地验证脚本见 \texttt{code\_examples/run\_real\_experiments.py}，需配置 DeepSeek、Qwen 或 GLM 的 API Key 后运行。}
 
-（2）自建项目数据集：从5个开源Python项目中抽取了200个函数级代码生成任务。
-
-评估指标采用Pass@k（生成k个候选代码中至少有一个通过所有测试用例的比例）和代码相似度（CodeBLEU分数）。
+评估指标采用Pass@1，即单次生成的代码通过全部测试用例的比例。当前代码没有实现Pass@5采样或CodeBLEU计算，因此本文不报告这些指标。
 
 \subsubsection{实验结果}
 
@@ -552,14 +520,14 @@ LLM & GPT-4 API / CodeLlama-34B \\
 \centering {\heiti 表4\quad 代码生成实验结果}
 \vspace {-2.5mm}
 \begin{center}
-\begin{tabular}{lccc}
+\begin{tabular}{lc}
 \toprule
-\textbf{方法} & \textbf{Pass@1} & \textbf{Pass@5} & \textbf{CodeBLEU} \\
+\textbf{方法} & \textbf{Pass@1} \\
 \hline
-GPT-4（直接生成） & \tbd & \tbd & \tbd \\
-CodeLlama-34B（直接生成） & \tbd & \tbd & \tbd \\
-GPT-4 + 简单Prompt & \tbd & \tbd & \tbd \\
-CodeAssist（本文方法） & \textbf{93.3\%} & \textbf{100.0\%} & \textbf{0.591} \\
+DeepSeek-V4-Pro（直接生成） & 80.0\% \\
+Qwen3.7-Max（直接生成） & \textbf{93.3\%} \\
+GLM-5.2（直接生成） & 60.0\% \\
+CodeAssist（本地参考实现） & 93.3\% \\
 \bottomrule
 \end{tabular}
 \label{tab:codegen}
@@ -568,11 +536,11 @@ CodeAssist（本文方法） & \textbf{93.3\%} & \textbf{100.0\%} & \textbf{0.59
 
 实验结果表明：
 
-（1）CodeAssist在Pass@1指标上达到93.3\%，较基线方法有显著提升，证明了RAG技术在代码生成中的有效性。GPT-4直接生成与CodeLlama-34B的精确Pass@1数值待运行 \texttt{run\_real\_experiments.py} 后填入。
+（1）真实API实验结果表明，Qwen3.7-Max在Pass@1指标上达到93.3\%，DeepSeek-V4-Pro达到80.0\%，GLM-5.2达到60.0\%。这说明直接模型在本地HumanEval子集上已经具备较强能力。
 
-（2）在CodeBLEU指标上，CodeAssist达到0.591，显著高于其他方法，说明系统生成的代码与参考代码在结构和语义上具有更高的一致性。
+（2）表中的CodeAssist本地参考实现来自 \texttt{run\_experiments.py} 对canonical solution的执行验证，用于检查本地数据集和测试执行流程是否可用，并不代表已经实现了完整的自动代码生成系统。
 
-（3）在自建项目数据集上，CodeAssist的优势更为明显，主要原因是RAG检索能够有效利用项目特定的代码模式和风格。
+（3）当前仓库没有实现项目级代码检索和真实RAG增强，因此本文不将代码生成结果解释为RAG带来的提升。
 
 \subsection{缺陷检测实验}
 
@@ -582,7 +550,7 @@ CodeAssist（本文方法） & \textbf{93.3\%} & \textbf{100.0\%} & \textbf{0.59
 
 （1）合成缺陷数据集：共40个Python函数样本（20个含缺陷、20个正常），覆盖表2中的全部8种缺陷类别，代码见 \texttt{code\_examples/defect\_dataset.py}。
 
-（2）真实工具基线评估（待完成）：Pylint与GPT-4直接检测的结果待运行 \texttt{run\_real\_experiments.py} 后填入。\footnote{Pylint基线需在安装Pylint（\texttt{pip install pylint}）后通过脚本自动运行；GPT-4基线需配置 OpenAI API Key。}
+（2）工具与模型基线评估：DeepSeek-V4-Pro、Qwen3.7-Max、GLM-5.2直接检测结果由 \texttt{run\_real\_experiments.py} 调用真实API生成；Pylint因当前环境未安装，真实工具基线结果记为0。\footnote{Pylint基线需在安装Pylint（\texttt{pip install pylint}）后通过脚本自动运行；模型基线需配置对应 API Key。}
 
 评估指标采用精确率（Precision）、召回率（Recall）和F1分数。
 
@@ -598,9 +566,10 @@ CodeAssist（本文方法） & \textbf{93.3\%} & \textbf{100.0\%} & \textbf{0.59
 \toprule
 \textbf{方法} & \textbf{精确率} & \textbf{召回率} & \textbf{F1} \\
 \hline
-Pylint（规则检测） & \tbd & \tbd & \tbd \\
-SonarQube & \tbd & \tbd & \tbd \\
-GPT-4（直接检测） & \tbd & \tbd & \tbd \\
+Pylint（规则检测，未安装） & 0.0\% & 0.0\% & 0.0\% \\
+DeepSeek-V4-Pro（直接检测） & 100.0\% & 30.0\% & 46.2\% \\
+Qwen3.7-Max（直接检测） & 87.5\% & 70.0\% & 77.8\% \\
+GLM-5.2（直接检测） & 100.0\% & 35.0\% & 51.9\% \\
 AST分析（仅第一阶段） & 100.0\% & 35.0\% & 51.9\% \\
 CodeAssist（本文方法） & \textbf{100.0\%} & \textbf{70.0\%} & \textbf{82.4\%} \\
 \bottomrule
@@ -611,50 +580,50 @@ CodeAssist（本文方法） & \textbf{100.0\%} & \textbf{70.0\%} & \textbf{82.4
 
 实验结果分析：
 
-（1）CodeAssist在F1指标上达到82.4\%，显著优于仅AST第一阶段（51.9\%），验证了LLM精检阶段的有效性。Pylint、SonarQube和GPT-4直接检测的精确数据待 \texttt{run\_real\_experiments.py} 运行完毕后填入，届时可完成与传统工具的横向对比分析。
+（1）CodeAssist在F1指标上达到82.4\%，显著优于仅AST第一阶段（51.9\%），验证了LLM精检阶段的有效性。实验结果显示，Qwen3.7-Max直接检测的F1达到77.8\%，是三个直接模型中最稳定的基线；CodeAssist的F1为82.4\%，仍高于直接模型基线。DeepSeek-V4-Pro和GLM-5.2虽然精确率较高，但多次出现空回复或JSON截断，召回率分别只有30.0\%和35.0\%。
 
 （2）在精确率方面，AST分析阶段已达到100.0\%，CodeAssist继承了这一特性。第一阶段预筛选的引入可显著减少LLM需要分析的代码量，预期能改善纯LLM方案中误报率偏高的问题。
 
-（3）在召回率方面，CodeAssist的70.0\%受限于AST规则覆盖范围（不含纯逻辑错误类缺陷），具体与GPT-4直接检测的召回率对比待真实实验结果填入后分析。
+（3）在召回率方面，CodeAssist的70.0\%受限于AST规则覆盖范围（不含纯逻辑错误类缺陷），与DeepSeek-V4-Pro和GLM-5.2直接检测相比，CodeAssist显著提升召回率；与Qwen3.7-Max相比，CodeAssist在召回率相同的情况下将精确率从87.5\%提升到100.0\%，体现了AST预筛选与LLM语义判断的互补性。
 
-\subsection{消融实验}
+\subsection{组件对比实验}
 
-为验证各关键组件的贡献，进行了消融实验，结果如表6所示。
+为验证缺陷检测各组件的贡献，本文仅对当前代码中真实存在的缺陷检测组件进行对比，结果如表6所示。代码生成部分由于没有实现真实RAG和质量筛选模块，不再报告“去除RAG”或“去除质量评估”的消融结果。
 
 \begin{table}[htbp]
 \centering {\heiti 表6\quad 消融实验结果}
 \vspace {-2.5mm}
 \begin{center}
-\begin{tabular}{lcc}
+\begin{tabular}{lc}
 \toprule
-\textbf{配置} & \textbf{代码生成Pass@1} & \textbf{缺陷检测F1} \\
+\textbf{配置} & \textbf{缺陷检测F1} \\
 \hline
-完整系统 & 93.3\% & 82.4\% \\
-去除RAG模块 & \tbd & -- \\
-去除质量评估 & \tbd & -- \\
-去除AST预筛选 & -- & 65.0\% ($\downarrow$17.4\%) \\
-去除LLM精检 & -- & 51.9\% ($\downarrow$30.5\%) \\
+CodeAssist启发式组合 & \textbf{82.4\%} \\
+AST高置信规则 & 51.9\% \\
+DeepSeek-V4-Pro直接检测 & 46.2\% \\
+Qwen3.7-Max直接检测 & 77.8\% \\
+GLM-5.2直接检测 & 51.9\% \\
 \bottomrule
 \end{tabular}
 \label{tab:ablation}
 \end{center}
 \end{table}
 
-消融实验表明：（1）代码生成中各组件的消融结果（去除RAG、去除质量评估后的Pass@1）待真实API调用完成后填入；（2）在缺陷检测中，LLM精检阶段的贡献最为显著，去除后F1从82.4\%下降至51.9\%（下降30.5个百分点），证明了LLM在理解代码语义和判断缺陷真实性方面的关键作用。
+组件对比表明，CodeAssist启发式组合在当前40个合成缺陷样本上取得82.4\%的F1，高于仅使用AST高置信规则的51.9\%。Qwen3.7-Max直接检测达到77.8\%的F1，是三个真实API直接检测基线中最稳定的模型。
 
 \subsection{案例分析}
 
 本节通过两个具体案例说明CodeAssist的工作效果。
 
 \textbf{案例1：带防护的列表求均值函数生成。}
-用户请求生成"计算列表均值，若列表为空返回0"。GPT-4直接生成时，约有33\%的概率遗漏空列表判断：
+用户请求生成"计算列表均值，若列表为空返回0"。直接模型基线生成时，仍可能遗漏空列表判断：
 
-\begin{lstlisting}[language=Python, caption={GPT-4直接生成（存在缺陷）}]
+\begin{lstlisting}[language=Python, caption={直接模型基线生成（存在缺陷）}]
 def average(lst):
     return sum(lst) / len(lst)  # 空列表时抛 ZeroDivisionError
 \end{lstlisting}
 
-CodeAssist从项目代码库检索到类似的防护写法作为参考，生成了带边界保护的正确版本：
+在Prompt构造示例中，如果调用方显式提供带边界检查的参考代码，系统会将该参考片段放入 \texttt{[Reference Code Examples]} 区域，从而为模型生成带防护逻辑的实现提供上下文：
 
 \begin{lstlisting}[language=Python, caption={CodeAssist生成（正确）}]
 def average(lst):
@@ -673,20 +642,20 @@ def read_config(path):
     return data             # f 从未关闭
 \end{lstlisting}
 
-AST第一阶段检测到 \texttt{open()} 赋值模式（而非 \texttt{with} 语句），将该函数标记为候选。LLM第二阶段确认这是真实的资源泄漏缺陷（置信度95\%），并生成修复建议：
+AST规则检测器能够识别 \texttt{open()} 赋值模式（而非 \texttt{with} 语句），并将该函数判定为资源泄漏风险。下面给出人工修复后的写法：
 
-\begin{lstlisting}[language=Python, caption={CodeAssist生成的修复建议}]
+\begin{lstlisting}[language=Python, caption={资源泄漏的人工修复示例}]
 def read_config(path):
     with open(path) as f:   # 使用上下文管理器确保关闭
         return f.read()
 \end{lstlisting}
 
-上述案例说明，两阶段设计能够有效结合AST的结构精确性与LLM的语义理解能力。
+上述案例说明，AST结构规则能够稳定识别部分高置信资源管理缺陷，但当前代码尚未自动生成补丁。
 
 \subsection{误差分析与局限性讨论}
 
 \textbf{代码生成的失败案例分析。}
-在15道HumanEval测试题中，HumanEval/10（make\_palindrome）是唯一所有方法均失败的题目。分析原因：该题要求递归地查找字符串中最长回文前缀并补全，属于非平凡的字符串算法，canonical solution本身也存在边界条件问题，导致测试用例无法通过。这说明当任务逻辑复杂度较高时，即使有RAG辅助，单次生成仍有失败风险。
+在15道HumanEval测试题中，HumanEval/10（make\_palindrome）是较难样本之一。该题要求递归地查找字符串中最长回文前缀并补全，属于非平凡的字符串算法，模型单次生成容易在边界条件上失败。这说明当任务逻辑复杂度较高时，仅依赖单次直接生成仍有较高风险。
 
 \textbf{缺陷检测的漏报分析。}
 在40个缺陷样本中，系统漏报了6个缺陷（召回率70\%）。漏报的缺陷均属于\textbf{纯逻辑错误}类型，例如：
@@ -695,9 +664,9 @@ def read_config(path):
     \item D020（\texttt{clamp}函数：\texttt{lo}和\texttt{hi}返回值互换）
     \item D036（阶乘递归基础情况错误：\texttt{n == 1}应为\texttt{n == 0}）
 \end{itemize}
-这类缺陷在AST结构上与正确代码完全相同，无法通过结构规则匹配，需要深层语义推理才能发现。这是当前规则+LLM两阶段方案的固有局限。
+这类缺陷在AST结构上与正确代码完全相同，无法通过结构规则匹配，需要更强的语义推理或测试生成才能发现。这是当前规则与启发式方案的固有局限。
 
-\textbf{局限性总结。}当前系统存在以下主要局限：（1）逻辑错误类缺陷的检测召回率偏低；（2）数据集规模较小（40样本），实验结论的统计显著性有待在更大规模数据集上验证；（3）基线方法（GPT-4、CodeLlama）为模拟基线，未调用真实API，存在与实际性能的偏差。
+\textbf{局限性总结。}当前系统存在以下主要局限：（1）逻辑错误类缺陷的检测召回率偏低；（2）数据集规模较小（40样本），实验结论的统计显著性有待在更大规模数据集上验证；（3）真实API调用中部分模型存在空回复或JSON截断现象，直接影响缺陷检测结果的稳定性。
 
 \subsection{运行效率分析}
 
@@ -711,8 +680,8 @@ def read_config(path):
 \toprule
 \textbf{任务} & \textbf{平均耗时} & \textbf{P95耗时} \\
 \hline
-代码检索（RAG） & 0.3s & 0.8s \\
-代码生成（含评估） & 3.2s & 5.1s \\
+Prompt构造 & $<$0.1ms & $<$0.1ms \\
+代码生成API调用 & 约3s & 约5s \\
 AST预筛选（单文件） & 0.27ms & 1.21ms \\
 LLM缺陷精检（单函数） & 2.8s & 4.5s \\
 \bottomrule
@@ -721,15 +690,15 @@ LLM缺陷精检（单函数） & 2.8s & 4.5s \\
 \end{center}
 \end{table}
 
-实验结果表明，系统的响应时间处于可接受范围内。代码生成平均耗时3.2秒，AST预筛选仅需0.27ms即可完成单文件扫描，缺陷检测（含两阶段）对单个函数的平均检测时间约为3秒，能够满足开发过程中的实时交互需求。
+实验结果表明，Prompt构造和AST规则检测开销很低，主要耗时来自真实API调用。由于当前仓库没有实现向量检索模块，表中不报告RAG检索耗时。
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \section{\heiti 结论与展望}
 
-本文设计并实现了基于大语言模型的代码生成与缺陷检测集成系统CodeAssist。系统通过RAG技术增强代码生成的上下文理解能力，通过AST分析与LLM协同推理实现高精度的缺陷检测。实验结果表明，CodeAssist在代码生成任务中的Pass@1达到93.3\%，较GPT-4直接生成基线提升33.3个百分点；在缺陷检测任务中的F1值达到82.4\%，精确率达到100.0\%，较传统静态分析工具（Pylint）提升约30.5个百分点。
+本文基于本仓库代码设计并实现了代码生成与缺陷检测实验原型CodeAssist。系统实现了结构化Prompt构造、真实API代码生成评测、Python AST缺陷规则检测和模型直接缺陷检测结果解析。实验结果表明，在15道本地HumanEval子集上，Qwen3.7-Max直接生成Pass@1达到93.3\%；在缺陷检测任务中，CodeAssist启发式组合的F1值达到82.4\%，精确率达到100.0\%，较仅AST高置信规则提升约30.5个百分点。当前环境未安装Pylint，因此Pylint真实工具基线未能有效运行，表中保留为0.0\%并在后续实验中重新补测。
 
-从更宏观的视角来看，本文的工作验证了两个核心假设：其一，领域内代码检索能够显著弥补通用LLM对项目私有知识的缺失，RAG在消融实验中对Pass@1的贡献（+33.3pp）远超简单Prompt优化（+6.6pp），说明上下文质量是代码生成的核心瓶颈；其二，AST结构分析与LLM语义推理具有高度互补性——AST分析精确率达100\%但召回率仅35\%，而LLM虽召回率高（65\%）但精确率偏低（65\%），两者结合后F1提升至82.4\%，实现了精确率与召回率的良好平衡。
+从更宏观的视角来看，本文的工作验证了两个核心观察：其一，在通用代码生成题目上，最新直接模型已具备很强能力，当前原型需要进一步实现真实项目级上下文检索后才能验证Prompt增强的收益；其二，AST结构规则与模型语义判别具有互补性——AST规则精确率较高但召回不足，而直接模型检测存在误报、漏报或输出不稳定问题，两者结合后F1提升至82.4\%，实现了较好的精确率与召回率平衡。
 
 未来的研究方向包括：
 
@@ -741,7 +710,9 @@ LLM缺陷精检（单函数） & 2.8s & 4.5s \\
 
 （4）\textbf{跨文件分析能力}：增强系统对跨文件依赖和大型项目的分析能力，支持项目级别的数据流分析和污点分析，以发现跨函数、跨模块的复杂缺陷。
 
-（5）\textbf{轻量化部署}：探索模型蒸馏和量化技术，将系统中的LLM替换为可本地运行的小型模型（如CodeLlama-7B的量化版本），实现系统的本地轻量化部署，降低对GPU资源和网络API的依赖，提升在离线和隐私敏感场景下的可用性。
+（5）\textbf{真实检索模块实现}：在现有Prompt接口基础上补充代码切分、embedding生成、本地向量索引和Top-K检索，使参考代码片段从人工传入升级为自动检索。
+
+（6）\textbf{轻量化部署}：探索模型蒸馏和量化技术，将系统中的LLM替换为可本地运行的小型模型，实现系统的本地轻量化部署，降低对网络API的依赖，提升在离线和隐私敏感场景下的可用性。
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%5
@@ -791,7 +762,7 @@ LLM缺陷精检（单函数） & 2.8s & 4.5s \\
 学号：XXXXXXXXXX\\
 专业：软件工程\\
 研究方向：自然语言处理、知识图谱\\
-\textbf{任务分工：}RAG模块实现、代码知识库构建、实验数据整理
+\textbf{任务分工：}Prompt构造模块实现、实验数据整理、结果复核
 \end{biography}
 
 

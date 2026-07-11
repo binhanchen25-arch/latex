@@ -1,12 +1,9 @@
 \relax 
 \citation{allamanis2018survey}
-\citation{chen2021codex}
-\citation{li2022alphacode}
-\citation{roziere2023codellama}
-\citation{li2023starcoder}
 \@writefile{toc}{\contentsline {section}{\numberline {1}\heiti 引言}{2}{}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {2}\heiti 相关工作}{2}{}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {2.1}基于大语言模型的代码生成}{2}{}\protected@file@percent }
+\citation{deepseek2026v4}
+\citation{aliyun2026qwen37}
+\citation{zai2026glm52}
 \citation{lewis2020rag}
 \citation{lu2022reacc}
 \citation{zhou2023docprompting}
@@ -16,66 +13,67 @@
 \citation{fu2022linevul}
 \citation{feng2020codebert}
 \citation{sobania2023analysis}
+\@writefile{toc}{\contentsline {section}{\numberline {2}\heiti 相关工作}{3}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.1}基于大语言模型的代码生成}{3}{}\protected@file@percent }
 \@writefile{toc}{\contentsline {subsection}{\numberline {2.2}检索增强生成技术}{3}{}\protected@file@percent }
 \@writefile{toc}{\contentsline {subsection}{\numberline {2.3}代码缺陷检测}{3}{}\protected@file@percent }
 \@writefile{toc}{\contentsline {section}{\numberline {3}\heiti 系统架构设计}{3}{}\protected@file@percent }
 \@writefile{toc}{\contentsline {subsection}{\numberline {3.1}整体架构}{3}{}\protected@file@percent }
 \providecommand*\caption@xref[2]{\@setref\relax\@undefined{#1}}
-\newlabel{fig:architecture}{{\caption@xref {fig:architecture}{ on input line 268}}{4}{}{subsection.3.1}{}}
+\newlabel{fig:architecture}{{\caption@xref {fig:architecture}{ on input line 275}}{4}{}{subsection.3.1}{}}
 \@writefile{toc}{\contentsline {subsection}{\numberline {3.2}技术选型}{4}{}\protected@file@percent }
-\newlabel{tab:techstack}{{\caption@xref {tab:techstack}{ on input line 301}}{4}{}{subsection.3.2}{}}
-\@writefile{toc}{\contentsline {section}{\numberline {4}\heiti 代码生成模块设计与实现}{4}{}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {4.1}基于RAG的代码生成流程}{4}{}\protected@file@percent }
+\newlabel{tab:techstack}{{\caption@xref {tab:techstack}{ on input line 307}}{4}{}{subsection.3.2}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {4}\heiti 代码生成模块设计与实现}{5}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.1}结构化Prompt代码生成流程}{5}{}\protected@file@percent }
 \@writefile{toc}{\contentsline {subsection}{\numberline {4.2}Prompt工程设计}{5}{}\protected@file@percent }
 \@writefile{lol}{\contentsline {lstlisting}{\numberline {1}{\ignorespaces Prompt模板结构（伪代码）}}{5}{}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {4.3}代码质量评估}{5}{}\protected@file@percent }
-\@writefile{loa}{\contentsline {algorithm}{\numberline {1}{\ignorespaces 基于RAG的代码生成算法}}{6}{}\protected@file@percent }
-\newlabel{alg:rag}{{1}{6}{}{algorithm.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.3}代码执行评估}{6}{}\protected@file@percent }
+\@writefile{loa}{\contentsline {algorithm}{\numberline {1}{\ignorespaces 结构化Prompt代码生成与执行评测算法}}{6}{}\protected@file@percent }
+\newlabel{alg:prompt_codegen}{{1}{6}{}{algorithm.1}{}}
 \@writefile{toc}{\contentsline {section}{\numberline {5}\heiti 缺陷检测模块设计与实现}{6}{}\protected@file@percent }
 \@writefile{toc}{\contentsline {subsection}{\numberline {5.1}检测框架概述}{6}{}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {5.2}AST分析与缺陷模式匹配}{6}{}\protected@file@percent }
-\@writefile{loa}{\contentsline {algorithm}{\numberline {2}{\ignorespaces 两阶段代码缺陷检测算法}}{7}{}\protected@file@percent }
+\@writefile{loa}{\contentsline {algorithm}{\numberline {2}{\ignorespaces AST规则与启发式组合缺陷检测算法}}{7}{}\protected@file@percent }
 \newlabel{alg:detect}{{2}{7}{}{algorithm.2}{}}
-\newlabel{tab:defects}{{\caption@xref {tab:defects}{ on input line 461}}{7}{}{subsection.5.2}{}}
-\@writefile{toc}{\contentsline {subsection}{\numberline {5.3}LLM协同推理}{8}{}\protected@file@percent }
-\@writefile{lol}{\contentsline {lstlisting}{\numberline {2}{\ignorespaces 缺陷检测Prompt构建（伪代码）}}{8}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.2}AST分析与缺陷模式匹配}{7}{}\protected@file@percent }
+\newlabel{tab:defects}{{\caption@xref {tab:defects}{ on input line 454}}{7}{}{subsection.5.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.3}真实API直接检测}{8}{}\protected@file@percent }
+\@writefile{lol}{\contentsline {lstlisting}{\numberline {2}{\ignorespaces 真实API缺陷检测Prompt结构}}{8}{}\protected@file@percent }
 \@writefile{toc}{\contentsline {subsection}{\numberline {5.4}修复建议生成}{8}{}\protected@file@percent }
 \@writefile{toc}{\contentsline {section}{\numberline {6}\heiti 实验与结果分析}{8}{}\protected@file@percent }
 \@writefile{toc}{\contentsline {subsection}{\numberline {6.1}实验环境}{8}{}\protected@file@percent }
+\newlabel{tab:env}{{\caption@xref {tab:env}{ on input line 501}}{8}{}{subsection.6.1}{}}
 \@writefile{toc}{\contentsline {subsection}{\numberline {6.2}代码生成实验}{8}{}\protected@file@percent }
 \@writefile{toc}{\contentsline {subsubsection}{\numberline {6.2.1}数据集与评估指标}{8}{}\protected@file@percent }
-\newlabel{tab:env}{{\caption@xref {tab:env}{ on input line 531}}{9}{}{subsection.6.1}{}}
 \@writefile{toc}{\contentsline {subsubsection}{\numberline {6.2.2}实验结果}{9}{}\protected@file@percent }
-\newlabel{tab:codegen}{{\caption@xref {tab:codegen}{ on input line 565}}{9}{}{subsubsection.6.2.2}{}}
-\@writefile{toc}{\contentsline {subsection}{\numberline {6.3}缺陷检测实验}{10}{}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsubsection}{\numberline {6.3.1}数据集与评估指标}{10}{}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsubsection}{\numberline {6.3.2}实验结果}{10}{}\protected@file@percent }
-\newlabel{tab:defect}{{\caption@xref {tab:defect}{ on input line 608}}{10}{}{subsubsection.6.3.2}{}}
-\@writefile{toc}{\contentsline {subsection}{\numberline {6.4}消融实验}{10}{}\protected@file@percent }
+\newlabel{tab:codegen}{{\caption@xref {tab:codegen}{ on input line 533}}{9}{}{subsubsection.6.2.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.3}缺陷检测实验}{9}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {6.3.1}数据集与评估指标}{9}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {6.3.2}实验结果}{9}{}\protected@file@percent }
+\newlabel{tab:defect}{{\caption@xref {tab:defect}{ on input line 577}}{10}{}{subsubsection.6.3.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.4}组件对比实验}{10}{}\protected@file@percent }
+\newlabel{tab:ablation}{{\caption@xref {tab:ablation}{ on input line 608}}{10}{}{subsection.6.4}{}}
 \@writefile{toc}{\contentsline {subsection}{\numberline {6.5}案例分析}{10}{}\protected@file@percent }
-\newlabel{tab:ablation}{{\caption@xref {tab:ablation}{ on input line 639}}{11}{}{subsection.6.4}{}}
-\@writefile{lol}{\contentsline {lstlisting}{\numberline {3}{\ignorespaces GPT-4直接生成（存在缺陷）}}{11}{}\protected@file@percent }
+\@writefile{lol}{\contentsline {lstlisting}{\numberline {3}{\ignorespaces 直接模型基线生成（存在缺陷）}}{10}{}\protected@file@percent }
 \@writefile{lol}{\contentsline {lstlisting}{\numberline {4}{\ignorespaces CodeAssist生成（正确）}}{11}{}\protected@file@percent }
 \@writefile{lol}{\contentsline {lstlisting}{\numberline {5}{\ignorespaces 含资源泄漏的代码}}{11}{}\protected@file@percent }
-\@writefile{lol}{\contentsline {lstlisting}{\numberline {6}{\ignorespaces CodeAssist生成的修复建议}}{11}{}\protected@file@percent }
+\@writefile{lol}{\contentsline {lstlisting}{\numberline {6}{\ignorespaces 资源泄漏的人工修复示例}}{11}{}\protected@file@percent }
 \@writefile{toc}{\contentsline {subsection}{\numberline {6.6}误差分析与局限性讨论}{11}{}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {6.7}运行效率分析}{12}{}\protected@file@percent }
-\newlabel{tab:efficiency}{{\caption@xref {tab:efficiency}{ on input line 720}}{12}{}{subsection.6.7}{}}
-\@writefile{toc}{\contentsline {section}{\numberline {7}\heiti 结论与展望}{12}{}\protected@file@percent }
 \bibstyle{gbt7714-numerical}
 \bibdata{ref.bib}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.7}运行效率分析}{12}{}\protected@file@percent }
+\newlabel{tab:efficiency}{{\caption@xref {tab:efficiency}{ on input line 689}}{12}{}{subsection.6.7}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {7}\heiti 结论与展望}{12}{}\protected@file@percent }
 \bibcite{allamanis2018survey}{{1}{2018}{{Allamanis et~al.}}{{Allamanis, Barr, Devanbu, and Sutton}}}
-\bibcite{chen2021codex}{{2}{2021}{{Chen et~al.}}{{Chen, Tworek, Jun, et~al.}}}
-\bibcite{li2022alphacode}{{3}{2022}{{Li et~al.}}{{Li, Choi, Chung, et~al.}}}
-\bibcite{roziere2023codellama}{{4}{2023}{{Roziere et~al.}}{{Roziere, Gehring, Gloeckle, et~al.}}}
-\bibcite{li2023starcoder}{{5}{2023}{{Li et~al.}}{{Li, Allal, Zi, et~al.}}}
-\bibcite{lewis2020rag}{{6}{2020}{{Lewis et~al.}}{{Lewis, Perez, Piktus, et~al.}}}
-\bibcite{lu2022reacc}{{7}{2022}{{Lu et~al.}}{{Lu, Duan, Han, et~al.}}}
-\bibcite{zhou2023docprompting}{{8}{2023}{{Zhou et~al.}}{{Zhou, Alon, Xu, et~al.}}}
-\bibcite{di2024codefuse}{{9}{2024}{{Di et~al.}}{{Di, Jiang, Wang, et~al.}}}
-\bibcite{ayewah2008findbugs}{{10}{2008}{{Ayewah et~al.}}{{Ayewah, Pugh, Morgenthaler, et~al.}}}
-\bibcite{pradel2018deepbugs}{{11}{2018}{{Pradel et~al.}}{{Pradel and Sen}}}
-\bibcite{fu2022linevul}{{12}{2022}{{Fu et~al.}}{{Fu and Tantithamthavorn}}}
-\bibcite{feng2020codebert}{{13}{2020}{{Feng et~al.}}{{Feng, Guo, Tang, et~al.}}}
-\bibcite{sobania2023analysis}{{14}{2023}{{Sobania et~al.}}{{Sobania, Briesch, Hanna, and Petke}}}
-\gdef \@abspage@last{15}
+\bibcite{deepseek2026v4}{{2}{2026}{{DeepSeek}}{{}}}
+\bibcite{aliyun2026qwen37}{{3}{2026}{{Alibaba Cloud Model Studio}}{{}}}
+\bibcite{zai2026glm52}{{4}{2026}{{Z.ai}}{{}}}
+\bibcite{lewis2020rag}{{5}{2020}{{Lewis et~al.}}{{Lewis, Perez, Piktus, et~al.}}}
+\bibcite{lu2022reacc}{{6}{2022}{{Lu et~al.}}{{Lu, Duan, Han, et~al.}}}
+\bibcite{zhou2023docprompting}{{7}{2023}{{Zhou et~al.}}{{Zhou, Alon, Xu, et~al.}}}
+\bibcite{di2024codefuse}{{8}{2024}{{Di et~al.}}{{Di, Jiang, Wang, et~al.}}}
+\bibcite{ayewah2008findbugs}{{9}{2008}{{Ayewah et~al.}}{{Ayewah, Pugh, Morgenthaler, et~al.}}}
+\bibcite{pradel2018deepbugs}{{10}{2018}{{Pradel et~al.}}{{Pradel and Sen}}}
+\bibcite{fu2022linevul}{{11}{2022}{{Fu et~al.}}{{Fu and Tantithamthavorn}}}
+\bibcite{feng2020codebert}{{12}{2020}{{Feng et~al.}}{{Feng, Guo, Tang, et~al.}}}
+\bibcite{sobania2023analysis}{{13}{2023}{{Sobania et~al.}}{{Sobania, Briesch, Hanna, and Petke}}}
+\gdef \@abspage@last{14}

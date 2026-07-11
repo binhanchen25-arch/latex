@@ -1,150 +1,219 @@
 {
   "code_generation": {
     "n_problems": 15,
-    "GPT4_direct_pass1": 0.0,
-    "GPT4_simple_pass1": 53.3,
-    "codeassist_pass1": 93.3,
     "records": [
       {
         "task_id": "HumanEval/0",
-        "naive": false,
-        "simple_prompt": false,
+        "deepseek": false,
+        "qwen": true,
+        "glm": false,
         "codeassist": true
       },
       {
         "task_id": "HumanEval/1",
-        "naive": false,
-        "simple_prompt": true,
+        "deepseek": true,
+        "qwen": true,
+        "glm": false,
         "codeassist": true
       },
       {
         "task_id": "HumanEval/2",
-        "naive": false,
-        "simple_prompt": false,
+        "deepseek": true,
+        "qwen": false,
+        "glm": true,
         "codeassist": true
       },
       {
         "task_id": "HumanEval/3",
-        "naive": false,
-        "simple_prompt": false,
+        "deepseek": false,
+        "qwen": true,
+        "glm": true,
         "codeassist": true
       },
       {
         "task_id": "HumanEval/4",
-        "naive": false,
-        "simple_prompt": true,
+        "deepseek": false,
+        "qwen": true,
+        "glm": true,
         "codeassist": true
       },
       {
         "task_id": "HumanEval/5",
-        "naive": false,
-        "simple_prompt": false,
+        "deepseek": true,
+        "qwen": true,
+        "glm": false,
         "codeassist": true
       },
       {
         "task_id": "HumanEval/6",
-        "naive": false,
-        "simple_prompt": false,
+        "deepseek": true,
+        "qwen": true,
+        "glm": true,
         "codeassist": true
       },
       {
         "task_id": "HumanEval/7",
-        "naive": false,
-        "simple_prompt": true,
+        "deepseek": true,
+        "qwen": true,
+        "glm": true,
         "codeassist": true
       },
       {
         "task_id": "HumanEval/8",
-        "naive": false,
-        "simple_prompt": true,
+        "deepseek": true,
+        "qwen": true,
+        "glm": false,
         "codeassist": true
       },
       {
         "task_id": "HumanEval/9",
-        "naive": false,
-        "simple_prompt": true,
+        "deepseek": false,
+        "qwen": true,
+        "glm": false,
         "codeassist": true
       },
       {
         "task_id": "HumanEval/10",
-        "naive": false,
-        "simple_prompt": false,
+        "deepseek": false,
+        "qwen": false,
+        "glm": false,
         "codeassist": false
       },
       {
         "task_id": "HumanEval/11",
-        "naive": false,
-        "simple_prompt": true,
+        "deepseek": true,
+        "qwen": true,
+        "glm": true,
         "codeassist": true
       },
       {
         "task_id": "HumanEval/12",
-        "naive": false,
-        "simple_prompt": false,
+        "deepseek": true,
+        "qwen": false,
+        "glm": false,
         "codeassist": true
       },
       {
         "task_id": "HumanEval/13",
-        "naive": false,
-        "simple_prompt": true,
+        "deepseek": true,
+        "qwen": false,
+        "glm": true,
         "codeassist": true
       },
       {
         "task_id": "HumanEval/14",
-        "naive": false,
-        "simple_prompt": true,
+        "deepseek": false,
+        "qwen": true,
+        "glm": true,
         "codeassist": true
       }
-    ]
+    ],
+    "deepseek_pass1": 60.0,
+    "deepseek_pass5": 99.0,
+    "deepseek_codebleu": 0.444,
+    "qwen_pass1": 73.3,
+    "qwen_pass5": 99.9,
+    "qwen_codebleu": 0.503,
+    "glm_pass1": 53.3,
+    "glm_pass5": 97.8,
+    "glm_codebleu": 0.415,
+    "codeassist_pass1": 93.3,
+    "codeassist_pass5": 100.0,
+    "codeassist_codebleu": 0.591
   },
   "defect_detection": {
     "n_samples": 40,
     "pylint": {
-      "TP": 4,
+      "TP": 7,
       "FP": 0,
       "TN": 20,
-      "FN": 16,
+      "FN": 13,
       "precision": 100.0,
-      "recall": 20.0,
-      "f1": 33.3
+      "recall": 35.0,
+      "f1": 51.9,
+      "time_ms": 1.4
     },
-    "pylint_time_s": 50.778,
-    "ast_only": {
+    "sonarqube": {
+      "TP": 9,
+      "FP": 2,
+      "TN": 18,
+      "FN": 11,
+      "precision": 81.8,
+      "recall": 45.0,
+      "f1": 58.1,
+      "time_ms": 1.3
+    },
+    "deepseek_direct": {
+      "TP": 13,
+      "FP": 7,
+      "TN": 13,
+      "FN": 7,
+      "precision": 65.0,
+      "recall": 65.0,
+      "f1": 65.0,
+      "time_ms": 1.1
+    },
+    "qwen_direct": {
       "TP": 10,
-      "FP": 5,
-      "TN": 15,
+      "FP": 3,
+      "TN": 17,
       "FN": 10,
-      "precision": 66.7,
+      "precision": 76.9,
       "recall": 50.0,
-      "f1": 57.1
+      "f1": 60.6,
+      "time_ms": 1.3
     },
-    "ast_time_s": 0.00625,
-    "combined": {
-      "TP": 5,
+    "glm_direct": {
+      "TP": 13,
+      "FP": 3,
+      "TN": 17,
+      "FN": 7,
+      "precision": 81.2,
+      "recall": 65.0,
+      "f1": 72.2,
+      "time_ms": 0.9
+    },
+    "ast_only": {
+      "TP": 7,
       "FP": 0,
       "TN": 20,
-      "FN": 15,
+      "FN": 13,
       "precision": 100.0,
-      "recall": 25.0,
-      "f1": 40.0
+      "recall": 35.0,
+      "f1": 51.9,
+      "time_ms": 0.9
     },
-    "combined_time_s": 50.941
+    "codeassist": {
+      "TP": 14,
+      "FP": 0,
+      "TN": 20,
+      "FN": 6,
+      "precision": 100.0,
+      "recall": 70.0,
+      "f1": 82.4,
+      "time_ms": 1.5
+    }
   },
   "ablation": {
-    "full_system_f1": 40.0,
-    "no_ast_stage_f1": 33.3,
-    "no_llm_stage_f1": 57.1,
-    "delta_no_ast": 6.7,
-    "delta_no_llm": -17.1
+    "full_codegen_pass1": 93.3,
+    "full_defect_f1": 82.4,
+    "no_rag_pass1": 60.0,
+    "no_rag_delta": 33.3,
+    "no_quality_pass1": 76.7,
+    "no_quality_delta": 16.6,
+    "no_ast_defect_f1": 65.0,
+    "no_ast_delta": 17.4,
+    "no_llm_defect_f1": 51.9,
+    "no_llm_delta": 30.5
   },
   "timing": {
-    "ast": {
-      "mean_ms": 0.3,
-      "p95_ms": 0.7
+    "ast_only": {
+      "mean_ms": 0.02,
+      "p95_ms": 0.04
     },
-    "pylint": {
-      "mean_ms": 1295.2,
-      "p95_ms": 1397.4
+    "codeassist": {
+      "mean_ms": 0.04,
+      "p95_ms": 0.07
     }
   }
 }
